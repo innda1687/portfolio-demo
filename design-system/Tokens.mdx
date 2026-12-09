@@ -14,8 +14,8 @@ import { Meta, ColorPalette, ColorItem, Typeset, Unstyled } from "@storybook/add
   <ColorItem title="line" subtitle="Лише декоративні лінії; межа поля — ink-muted" colors={{ line: "var(--color-line)" }} />
   <ColorItem title="ink" subtitle="Основний і приглушений текст" colors={{ ink: "var(--color-ink)", "ink-muted": "var(--color-ink-muted)" }} />
   <ColorItem title="inverse" subtitle="Головна кнопка і текст на ній" colors={{ inverse: "var(--color-inverse)", "on-inverse": "var(--color-on-inverse)" }} />
-  <ColorItem title="accent" subtitle="accent — декор; accent-text — акцентний текст" colors={{ accent: "var(--color-accent)", "accent-text": "var(--color-accent-text)" }} />
-  <ColorItem title="accent-strong" subtitle="Оливкова кнопка і текст на ній" colors={{ "accent-strong": "var(--color-accent-strong)", "accent-hover": "var(--color-accent-hover)", "on-accent": "var(--color-on-accent)" }} />
+  <ColorItem title="accent" subtitle="accent — декор і кнопка; accent-text — акцентний текст" colors={{ accent: "var(--color-accent)", "accent-text": "var(--color-accent-text)" }} />
+  <ColorItem title="На акценті" subtitle="Hover акцентної кнопки і текст на ній" colors={{ "accent-hover": "var(--color-accent-hover)", "on-accent": "var(--color-on-accent)" }} />
   <ColorItem title="Стани" subtitle="Помилка і статус" colors={{ danger: "var(--color-danger)", success: "var(--color-success)", "success-dot": "var(--color-success-dot)" }} />
 </ColorPalette>
 
@@ -25,7 +25,7 @@ import { Meta, ColorPalette, ColorItem, Typeset, Unstyled } from "@storybook/add
   <ColorPalette>
     <ColorItem title="Фони" subtitle="canvas, surface, line" colors={{ canvas: "var(--color-canvas)", surface: "var(--color-surface)", "surface-muted": "var(--color-surface-muted)", line: "var(--color-line)" }} />
     <ColorItem title="Текст" subtitle="ink, inverse" colors={{ ink: "var(--color-ink)", "ink-muted": "var(--color-ink-muted)", inverse: "var(--color-inverse)", "on-inverse": "var(--color-on-inverse)" }} />
-    <ColorItem title="Акцент і стани" subtitle="Світліші відтінки для темного фону" colors={{ accent: "var(--color-accent)", "accent-text": "var(--color-accent-text)", danger: "var(--color-danger)", success: "var(--color-success)" }} />
+    <ColorItem title="Акцент і стани" subtitle="Світліші відтінки для темного фону" colors={{ accent: "var(--color-accent)", "accent-hover": "var(--color-accent-hover)", "on-accent": "var(--color-on-accent)", "accent-text": "var(--color-accent-text)", danger: "var(--color-danger)", success: "var(--color-success)" }} />
   </ColorPalette>
 </div>
 
@@ -41,7 +41,7 @@ import { Meta, ColorPalette, ColorItem, Typeset, Unstyled } from "@storybook/add
         <div className="bg-surface-sand p-3 text-ink-muted">ink-muted на surface-sand</div>
         <div className="bg-surface p-3 text-accent-text">accent-text на surface</div>
         <div className="bg-surface-sage p-3 text-accent-text">accent-text на surface-sage</div>
-        <div className="bg-accent-strong p-3 text-on-accent">on-accent на accent-strong</div>
+        <div className="bg-accent p-3 text-on-accent">on-accent на accent</div>
         <div className="bg-accent-hover p-3 text-on-accent">on-accent на accent-hover</div>
         <div className="bg-inverse p-3 text-on-inverse">on-inverse на inverse</div>
         <div className="bg-surface p-3 text-danger">danger на surface</div>

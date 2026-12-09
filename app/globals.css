@@ -26,12 +26,11 @@
   --color-inverse: #302631;
   --color-on-inverse: #ffffff;
 
-  /* Акцент: accent лише декоративний, для тексту є accent-text */
+  /* Акцент: accent — декор і заливка кнопки з текстом on-accent; для тексту accent-text */
   --color-accent: #939588;
   --color-accent-text: #64665a;
-  --color-accent-strong: #6b6d61;
-  --color-accent-hover: #5b5d52;
-  --color-on-accent: #ffffff;
+  --color-accent-hover: #a2a497;
+  --color-on-accent: #302631;
 
   /* Стани */
   --color-danger: #b3261e;
@@ -88,7 +87,7 @@
 
   /* Пропорції картинок */
   --aspect-portrait: 1 / 1;
-  --aspect-cover: 4 / 3;
+  --aspect-cover: 591 / 320;
 
   /* Розкладка. Дрібні відступи: тільки 2, 3, 4, 6, 8. */
   --spacing-section: 6rem;
@@ -111,6 +110,8 @@
   --color-on-inverse: #263142;
   --color-accent: #a9ab9e;
   --color-accent-text: #a9ab9e;
+  --color-accent-hover: #babcb0;
+  --color-on-accent: #263142;
   --color-danger: #ffb4ab;
   --color-success: #9fd4ad;
 }

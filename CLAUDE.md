@@ -22,7 +22,7 @@
 
 - Фони й лінії: `canvas`, `surface`, `surface-sage`, `surface-sand`, `surface-muted`, `line`.
 - Текст: `ink`, `ink-muted`; на головній кнопці фон `inverse`, текст `on-inverse`.
-- Акцент: `accent` лише декоративний; для тексту `accent-text`; кнопка `accent-strong` / `accent-hover` з текстом `on-accent`.
+- Акцент: `accent` — декор і заливка основної кнопки (`accent-hover` при наведенні, текст `on-accent`); для акцентного тексту `accent-text`.
 - Стани: `danger`, `success`, `success-dot`.
 - Межа поля форми й кнопки без заливки: `ink-muted`, не `line`.
 - Текстові стилі: `text-display`, `display-sm`, `heading`, `title`, `lead`, `body`, `button`, `caption`, `label` (з `font-mono uppercase`).
@@ -32,7 +32,12 @@
 
 ## Компоненти
 
-Заповнимо далі.
+Лежать у `components/`, поруч у кожного одна історія з Controls і docs. Параметри й приклади: Storybook, вкладка Docs. Перш ніж робити новий елемент, перевір, чи немає готового.
+
+- `Button` — дії й помітні переходи; `primary` / `secondary`, `md` / `lg`.
+- `FormField` — поле форми з підписом і станом помилки.
+- `WorkCard` — клікабельна картка роботи; обкладинки з `assets/`.
+- `Navigation` — меню сайту; на вузькому екрані кнопка з меню поверх сторінки.
 
 ## Правила
 
