@@ -22,7 +22,7 @@ const description = `
 ### Варіанти
 
 - **primary** — заливка \`accent\`, текст \`on-accent\`.
-- **dark** — темна заливка \`inverse\`, текст \`on-inverse\`. Головна дія в блоці про мене.
+- **dark** — темна заливка \`inverse\`, текст \`on-inverse\`. Головна дія в блоці про мене. У темній темі виглядає як primary.
 - **link** — без заливки, колір \`link\`: посилання на Behance і LinkedIn.
 - **secondary** — без заливки, світла межа \`neutral-line\`, текст \`ink\`.
 
