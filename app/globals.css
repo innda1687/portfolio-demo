@@ -29,13 +29,34 @@
   /* Акцент: accent — декор і заливка кнопки з текстом on-accent; для тексту accent-text */
   --color-accent: #939588;
   --color-accent-text: #64665a;
-  --color-accent-hover: #a2a497;
-  --color-on-accent: #302631;
+  --color-accent-hover: #85877a;
+  --color-on-accent: #ffffff;
+
+  /* Перемикачі в шапці (з макета) і посилання на профілі */
+  --color-neutral-line: #d3d7dc;
+  --color-neutral-text: #62676f;
+  --color-neutral-strong: #1c1d1f;
+  --color-on-neutral-strong: #e9ebee;
+  --color-link: #743d64;
 
   /* Стани */
   --color-danger: #b3261e;
   --color-success: #2f5d3a;
   --color-success-dot: #2fa34f;
+  --color-status: rgb(255 255 255 / 0.7);
+
+  /* Пульсація крапки «доступна зараз» */
+  --animate-status-pulse: status-pulse 2s ease-out infinite;
+  @keyframes status-pulse {
+    from {
+      opacity: 0.6;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: scale(3);
+    }
+  }
 
   /* Шрифти (змінні задає app/fonts.ts) */
   --font-sans: var(--font-inter), system-ui, sans-serif;
@@ -114,6 +135,12 @@
   --color-on-accent: #263142;
   --color-danger: #ffb4ab;
   --color-success: #9fd4ad;
+  --color-status: rgb(255 255 255 / 0.08);
+  --color-neutral-line: rgb(255 255 255 / 0.2);
+  --color-neutral-text: #aab2c0;
+  --color-neutral-strong: #e9ebee;
+  --color-on-neutral-strong: #1c1d1f;
+  --color-link: #ffffff;
 }
 
 @layer base {

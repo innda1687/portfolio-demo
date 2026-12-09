@@ -23,8 +23,9 @@
 - Фони й лінії: `canvas`, `surface`, `surface-sage`, `surface-sand`, `surface-muted`, `line`.
 - Текст: `ink`, `ink-muted`; на головній кнопці фон `inverse`, текст `on-inverse`.
 - Акцент: `accent` — декор і заливка основної кнопки (`accent-hover` при наведенні, текст `on-accent`); для акцентного тексту `accent-text`.
-- Стани: `danger`, `success`, `success-dot`.
-- Межа поля форми й кнопки без заливки: `ink-muted`, не `line`.
+- Стани: `danger`, `success`, `success-dot`; фон позначки статусу `status`, пульсація `animate-status-pulse`.
+- Перемикачі в шапці: `neutral-line`, `neutral-text`, `neutral-strong`, `on-neutral-strong`. Посилання на профілі: `link`.
+- Межа поля форми: `ink-muted`, не `line`. Кнопка без заливки (`secondary`): світла `neutral-line`, як у макеті.
 - Текстові стилі: `text-display`, `display-sm`, `heading`, `title`, `lead`, `body`, `button`, `caption`, `label` (з `font-mono uppercase`).
 - Радіуси: `rounded-control`, `rounded-card`. Пропорції: `aspect-portrait`, `aspect-cover`.
 - Відступи: кроки 2, 3, 4, 6, 8; між секціями `section` / `section-sm`; ширина `max-w-content`.
@@ -34,10 +35,16 @@
 
 Лежать у `components/`, поруч у кожного одна історія з Controls і docs. Параметри й приклади: Storybook, вкладка Docs. Перш ніж робити новий елемент, перевір, чи немає готового.
 
-- `Button` — дії й помітні переходи; `primary` / `secondary`, `md` / `lg`.
+- `Button` — дії й помітні переходи; `primary` / `secondary` / `dark` / `link`, `md` / `lg`.
 - `FormField` — поле форми з підписом і станом помилки.
 - `WorkCard` — клікабельна картка роботи; обкладинки з `assets/`.
 - `Navigation` — меню сайту; на вузькому екрані кнопка з меню поверх сторінки.
+- `LanguageSwitcher` — перемикач EN / DK / UA.
+- `ThemeToggle` — світла й темна тема.
+- `InfoCard` — кольорова картка з міткою й заголовком.
+- `Toolkit` — рядок інструментів із чипами.
+
+Головний екран: `app/HomeScreen.tsx`, тексти трьома мовами в `app/content.ts`.
 
 ## Правила
 
@@ -46,3 +53,4 @@
 ## Посилання
 
 - План сайту: [docs/plan-saytu-portfolio.md](docs/plan-saytu-portfolio.md)
+- Storybook на сайті: `/storybook` (збирається разом із сайтом командою `npm run build`; `public/storybook` не редагуй).

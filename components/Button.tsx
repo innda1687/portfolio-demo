@@ -9,7 +9,9 @@ const base =
 /* Робочий вигляд кожного варіанта разом з hover. Вимкнений вигляд спільний. */
 const variants = {
   primary: "cursor-pointer border-accent bg-accent text-on-accent hover:border-accent-hover hover:bg-accent-hover",
-  secondary: "cursor-pointer border-ink-muted text-ink hover:bg-surface-muted",
+  secondary: "cursor-pointer border-neutral-line text-ink hover:bg-surface-muted",
+  dark: "cursor-pointer border-inverse bg-inverse text-on-inverse hover:opacity-90",
+  link: "cursor-pointer border-link/25 text-link hover:bg-link/8",
 };
 
 const disabledStyle = "cursor-not-allowed border-line bg-surface-muted text-ink-muted";
@@ -22,7 +24,7 @@ const sizes = {
 export type ButtonProps = {
   /** Текст кнопки. */
   children: ReactNode;
-  /** primary — головна дія (на акценті), secondary — другорядна (без заливки). */
+  /** primary — на акценті, secondary — без заливки, dark — темна, link — посилання на профілі. */
   variant?: keyof typeof variants;
   /** md — звичайна, lg — велика. */
   size?: keyof typeof sizes;

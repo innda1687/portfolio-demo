@@ -8,7 +8,7 @@ const description = `
 
 | Параметр | Значення | За замовчуванням |
 | --- | --- | --- |
-| \`items\` | список \`{ label, href }\` | Work, Reviews, About, Contact |
+| \`items\` | список \`{ label, href }\`; зовнішні адреси відкриваються в новій вкладці | Work, Reviews, About, Contact |
 | \`activeHref\` | \`href\` активного пункту | немає |
 | \`menuLabel\` | назва кнопки на вузькому екрані | \`Menu\` |
 
@@ -28,7 +28,7 @@ const description = `
 
 ### Токени
 
-\`ink\`, \`ink-muted\`, \`line\`, \`surface\`, \`surface-muted\`, \`text-lead\`, \`text-button\`, \`rounded-control\`, \`rounded-card\`, відступи 2, 3 і 6.
+\`ink\`, \`ink-muted\`, \`line\`, \`surface\`, \`surface-muted\`, \`text-lead\`, \`text-button\`, \`rounded-control\`, \`rounded-card\`, відступи 2 і 3.
 
 ### Коли використовувати
 

@@ -20,7 +20,7 @@ export const navigationItems: NavigationItem[] = [
 
 const focus = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
 
-const itemBase = `block rounded-control px-3 py-2 text-lead whitespace-nowrap transition-colors hover:bg-surface-muted hover:text-ink max-md:py-3 ${focus}`;
+const itemBase = `block rounded-control px-3 py-2 text-lead whitespace-nowrap transition-colors hover:bg-surface-muted hover:text-ink max-lg:py-3 ${focus}`;
 
 export type NavigationProps = {
   /** Пункти меню. За замовчуванням розділи з макета. */
@@ -74,7 +74,7 @@ export function Navigation({ items = navigationItems, activeHref, menuLabel = "M
         aria-expanded={open}
         aria-controls={listId}
         onClick={() => setOpen((value) => !value)}
-        className={`inline-flex cursor-pointer items-center gap-2 rounded-control border border-ink-muted px-6 py-3 text-button text-ink transition-colors hover:bg-surface-muted md:hidden ${focus}`}
+        className={`inline-flex cursor-pointer items-center gap-2 rounded-control border border-ink-muted px-6 py-3 text-button text-ink transition-colors hover:bg-surface-muted lg:hidden ${focus}`}
       >
         {menuLabel}
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
@@ -90,19 +90,21 @@ export function Navigation({ items = navigationItems, activeHref, menuLabel = "M
       {/* На вузькому екрані список лежить поверх сторінки (absolute) і не зсуває її. */}
       <ul
         id={listId}
-        className={`md:flex md:items-center md:gap-6 max-md:absolute max-md:top-full max-md:right-0 max-md:z-10 max-md:mt-2 max-md:w-max max-md:flex-col max-md:gap-2 max-md:rounded-card max-md:border max-md:border-line max-md:bg-surface max-md:p-3 ${
-          open ? "max-md:flex" : "max-md:hidden"
+        className={`lg:flex lg:items-center lg:gap-2 max-lg:absolute max-lg:top-full max-lg:right-0 max-lg:z-10 max-lg:mt-2 max-lg:w-max max-lg:flex-col max-lg:gap-2 max-lg:rounded-card max-lg:border max-lg:border-line max-lg:bg-surface max-lg:p-3 ${
+          open ? "max-lg:flex" : "max-lg:hidden"
         }`}
       >
         {items.map((item) => {
           const active = item.href === activeHref;
           return (
-            <li key={item.href}>
+            <li key={item.label}>
               <Link
                 href={item.href}
                 /* Для розділу на тій самій сторінці — location, для окремої сторінки — page. */
                 aria-current={active ? (item.href.startsWith("#") ? "location" : "page") : undefined}
                 className={`${itemBase} ${active ? "text-ink underline underline-offset-8" : "text-ink-muted"}`}
+                target={item.href.startsWith("https://") ? "_blank" : undefined}
+                rel={item.href.startsWith("https://") ? "noopener noreferrer" : undefined}
                 onClick={() => setOpen(false)}
               >
                 {item.label}

@@ -9,7 +9,7 @@ const description = `
 | Параметр | Значення | За замовчуванням |
 | --- | --- | --- |
 | \`children\` | текст кнопки | обовʼязковий |
-| \`variant\` | \`primary\`, \`secondary\` | \`primary\` |
+| \`variant\` | \`primary\`, \`secondary\`, \`dark\`, \`link\` | \`primary\` |
 | \`size\` | \`md\` (звичайна), \`lg\` (велика) | \`md\` |
 | \`arrow\` | стрілка ↗ після тексту | \`false\` |
 | \`disabled\` | вимкнена | \`false\` |
@@ -22,22 +22,24 @@ const description = `
 ### Варіанти
 
 - **primary** — заливка \`accent\`, текст \`on-accent\`.
-- **secondary** — без заливки, межа \`ink-muted\`, текст \`ink\`.
+- **dark** — темна заливка \`inverse\`, текст \`on-inverse\`. Головна дія в блоці про мене.
+- **link** — без заливки, колір \`link\`: посилання на Behance і LinkedIn.
+- **secondary** — без заливки, світла межа \`neutral-line\`, текст \`ink\`.
 
 ### Стани
 
 - **Default** — спокійний вигляд.
-- **Hover** — primary переходить на \`accent-hover\`, secondary отримує фон \`surface-muted\`.
+- **Hover** — primary переходить на \`accent-hover\`, secondary отримує фон \`surface-muted\`, dark трохи світлішає, link отримує легкий фон \`link\`.
 - **Focus** — контур \`ink\` навколо кнопки при переході клавішею Tab.
 - **Disabled** — приглушений вигляд, дія не спрацьовує. Кнопка лишається у фокусі (\`aria-disabled\`, не \`disabled\`), а пояснення під нею зчитується разом із нею (\`aria-describedby\`). Вимкнена кнопка з \`href\` нікуди не веде.
 
 ### Токени
 
-\`accent\`, \`accent-hover\`, \`on-accent\`, \`ink\`, \`ink-muted\`, \`line\`, \`surface-muted\`, \`text-button\`, \`text-caption\`, \`rounded-control\`, відступи 2, 3, 4, 6, 8.
+\`accent\`, \`accent-hover\`, \`on-accent\`, \`inverse\`, \`on-inverse\`, \`link\`, \`neutral-line\`, \`ink\`, \`ink-muted\`, \`line\`, \`surface-muted\`, \`text-button\`, \`text-caption\`, \`rounded-control\`, відступи 2, 3, 4, 6, 8.
 
 ### Коли використовувати
 
-- **Так:** дія або помітний перехід. У блоці — одна primary, решта secondary.
+- **Так:** дія або помітний перехід. У блоці — одна заповнена (primary або dark), решта secondary.
 - **Ні:** посилання всередині тексту, пункти меню, перемикач мов, чипи.
 - Вимикаючи кнопку, завжди пишіть \`disabledReason\`.
 
@@ -62,7 +64,7 @@ const meta = {
   },
   argTypes: {
     children: { control: "text" },
-    variant: { control: "select", options: ["primary", "secondary"] },
+    variant: { control: "select", options: ["primary", "secondary", "dark", "link"] },
     size: { control: "select", options: ["md", "lg"] },
     arrow: { control: "boolean" },
     disabled: { control: "boolean" },
