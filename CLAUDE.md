@@ -18,7 +18,17 @@
 
 ## Токени
 
-Заповнимо далі.
+Значення живуть тільки в `@theme` у `app/globals.css`. Перегляд: `npm run storybook`, сторінка Foundations/Tokens.
+
+- Фони й лінії: `canvas`, `surface`, `surface-sage`, `surface-sand`, `surface-muted`, `line`.
+- Текст: `ink`, `ink-muted`; на головній кнопці фон `inverse`, текст `on-inverse`.
+- Акцент: `accent` лише декоративний; для тексту `accent-text`; кнопка `accent-strong` / `accent-hover` з текстом `on-accent`.
+- Стани: `danger`, `success`, `success-dot`.
+- Межа поля форми й кнопки без заливки: `ink-muted`, не `line`.
+- Текстові стилі: `text-display`, `display-sm`, `heading`, `title`, `lead`, `body`, `button`, `caption`, `label` (з `font-mono uppercase`).
+- Радіуси: `rounded-control`, `rounded-card`. Пропорції: `aspect-portrait`, `aspect-cover`.
+- Відступи: кроки 2, 3, 4, 6, 8; між секціями `section` / `section-sm`; ширина `max-w-content`.
+- Темна тема: `data-theme="dark"` на `<html>`, назви токенів ті самі.
 
 ## Компоненти
 
