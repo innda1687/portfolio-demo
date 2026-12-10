@@ -2,18 +2,17 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Toolkit } from "./Toolkit";
 
 const description = `
-Рядок інструментів під головним блоком: мітка та чипи.
+Інструменти під головним блоком, поділені на групи: назва групи та чипи.
 
 ### Параметри
 
 | Параметр | Значення | За замовчуванням |
 | --- | --- | --- |
-| \`label\` | мітка перед списком | обовʼязковий |
-| \`tools\` | список назв | обовʼязковий |
+| \`groups\` | список \`{ label, tools }\` | обовʼязковий |
 
 ### Варіанти і стани
 
-Один варіант. Чипи не натискаються, тому станів не мають. На вузькому екрані переносяться в кілька рядків.
+Один варіант. На широкому екрані всі групи в один рядок, на середньому кожна окремим рядком. Чипи не натискаються, тому станів не мають. На вузькому екрані назва групи стає над чипами, а чипи переносяться.
 
 ### Токени
 
@@ -27,7 +26,7 @@ const description = `
 ### Як брати в код
 
 \`\`\`tsx
-<Toolkit label="Toolkit" tools={["Figma", "Photoshop"]} />
+<Toolkit groups={[{ label: "Design Tools", tools: ["Figma", "Photoshop"] }]} />
 \`\`\`
 `;
 
@@ -37,10 +36,15 @@ const meta = {
   tags: ["autodocs"],
   parameters: {
     docs: { description: { component: description } },
-    controls: { include: ["label", "tools"] },
+    controls: { include: ["groups"] },
   },
-  argTypes: { label: { control: "text" }, tools: { control: "object" } },
-  args: { label: "Toolkit", tools: ["Figma", "Photoshop", "Illustrator", "Adobe CC", "AI tools"] },
+  argTypes: { groups: { control: "object" } },
+  args: {
+    groups: [
+      { label: "Design Tools", tools: ["Figma", "Photoshop", "Illustrator", "Adobe Creative Cloud"] },
+      { label: "AI Tools", tools: ["Midjourney", "Claude", "Adobe Firefly", "Magnific AI"] },
+    ],
+  },
 } satisfies Meta<typeof Toolkit>;
 
 export default meta;

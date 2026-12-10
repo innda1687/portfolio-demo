@@ -6,6 +6,10 @@ export const LINKEDIN = "https://www.linkedin.com/in/diana-luppu-190793200/";
 
 export const htmlLang: Record<Language, string> = { en: "en", dk: "da", ua: "uk" };
 
+/* Назви інструментів однакові всіма мовами. */
+export const designTools = ["Figma", "Photoshop", "Illustrator", "Adobe Creative Cloud"];
+export const aiTools = ["Midjourney", "Claude", "Adobe Firefly", "Magnific AI"];
+
 export const content = {
   en: {
     docTitle: "Diana Luppu — UX/UI & Brand Designer",
@@ -28,8 +32,8 @@ export const content = {
     expLabel: "Experience",
     expNum: "7+ yrs",
     expText: "60+ case studies across UX/UI, brand, and marketing, plus 30+ executive presentations.",
-    toolkitLabel: "Toolkit",
-    toolAi: "AI tools",
+    designToolsLabel: "Design Tools",
+    aiToolsLabel: "AI Tools",
   },
   dk: {
     docTitle: "Diana Luppu — UX/UI- og brand-designer",
@@ -52,8 +56,8 @@ export const content = {
     expLabel: "Erfaring",
     expNum: "7+ år",
     expText: "60+ casestudier inden for UX/UI, brand og marketing samt 30+ præsentationer for ledelsen.",
-    toolkitLabel: "Værktøjer",
-    toolAi: "AI-værktøjer",
+    designToolsLabel: "Designværktøjer",
+    aiToolsLabel: "AI-værktøjer",
   },
   ua: {
     docTitle: "Діана Луппу — UX/UI- та бренд-дизайнерка",
@@ -76,7 +80,7 @@ export const content = {
     expLabel: "Досвід",
     expNum: "7+ років",
     expText: "60+ кейсів з UX/UI, бренду та маркетингу й понад 30 презентацій для топменеджменту.",
-    toolkitLabel: "Інструменти",
-    toolAi: "AI-інструменти",
+    designToolsLabel: "Інструменти дизайну",
+    aiToolsLabel: "AI-інструменти",
   },
 };

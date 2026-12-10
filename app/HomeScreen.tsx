@@ -9,7 +9,7 @@ import { LanguageSwitcher, type Language } from "@/components/LanguageSwitcher";
 import { Navigation } from "@/components/Navigation";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Toolkit } from "@/components/Toolkit";
-import { BEHANCE, LINKEDIN, content, htmlLang } from "./content";
+import { BEHANCE, LINKEDIN, aiTools, content, designTools, htmlLang } from "./content";
 
 /* Розділів сторінки ще немає, тому пункти меню ведуть на профілі. */
 const navTargets = [BEHANCE, LINKEDIN, LINKEDIN, LINKEDIN];
@@ -99,7 +99,12 @@ export function HomeScreen() {
           </InfoCard>
 
           <div className="lg:col-span-3">
-            <Toolkit label={t.toolkitLabel} tools={["Figma", "Photoshop", "Illustrator", "Adobe CC", t.toolAi]} />
+            <Toolkit
+              groups={[
+                { label: t.designToolsLabel, tools: designTools },
+                { label: t.aiToolsLabel, tools: aiTools },
+              ]}
+            />
           </div>
         </main>
       </div>
