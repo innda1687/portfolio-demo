@@ -2,17 +2,34 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import bleghule from "@/assets/bleghule.png";
+import legore from "@/assets/legore.png";
+import moli from "@/assets/moli.png";
+import optim8 from "@/assets/optim8.png";
 import portrait from "@/assets/portrait.jpg";
+import rainbowsoffers from "@/assets/rainbowsoffers.png";
+import smartgravity from "@/assets/smartgravity.png";
 import { Button } from "@/components/Button";
 import { InfoCard } from "@/components/InfoCard";
 import { LanguageSwitcher, type Language } from "@/components/LanguageSwitcher";
 import { Navigation } from "@/components/Navigation";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Toolkit } from "@/components/Toolkit";
+import { WorkCard } from "@/components/WorkCard";
 import { BEHANCE, LINKEDIN, aiTools, content, designTools, htmlLang } from "./content";
 
-/* Розділів сторінки ще немає, тому пункти меню ведуть на профілі. */
-const navTargets = [BEHANCE, LINKEDIN, LINKEDIN, LINKEDIN];
+/* «Work» веде до кейсів. Інших розділів ще немає, тому решта пунктів веде на профілі. */
+const navTargets = ["#work", LINKEDIN, LINKEDIN, LINKEDIN];
+
+/* Порядок як у макеті. Сторінок кейсів ще немає, тому картки ведуть на Behance. */
+const works = [
+  { name: "SmartGravity", type: "logo", cover: smartgravity },
+  { name: "Moli", type: "packaging", cover: moli },
+  { name: "Legore", type: "logo", cover: legore },
+  { name: "Rainbowsoffers", type: "ecommerce", cover: rainbowsoffers },
+  { name: "Optim8", type: "dashboard", cover: optim8 },
+  { name: "Bleghule Vingård", type: "packaging", cover: bleghule },
+] as const;
 
 export function HomeScreen() {
   const [language, setLanguage] = useState<Language>("en");
@@ -71,7 +88,7 @@ export function HomeScreen() {
               <Button href={LINKEDIN} target="_blank" variant="dark" arrow>
                 {t.emailMe}
               </Button>
-              <Button href={BEHANCE} target="_blank" variant="secondary" arrow>
+              <Button href="#work" variant="secondary" arrow>
                 {t.seeWork}
               </Button>
             </div>
@@ -106,6 +123,28 @@ export function HomeScreen() {
               ]}
             />
           </div>
+
+          <section id="work" aria-labelledby="work-title" className="mt-section-sm lg:col-span-3">
+            <p className="font-mono text-label uppercase text-ink-muted">{t.workLabel}</p>
+            <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
+              <h2 id="work-title" className="text-heading text-ink">
+                {t.workTitle}
+              </h2>
+              <p className="font-mono text-label uppercase text-ink-muted">{t.workAside}</p>
+            </div>
+            <ul className="mt-8 grid gap-x-4 gap-y-8 md:grid-cols-2">
+              {works.map((work) => (
+                <li key={work.name}>
+                  <WorkCard
+                    href={BEHANCE}
+                    cover={work.cover}
+                    title={`${work.name} · ${t.workTypes[work.type]}`}
+                    actionLabel={t.viewWork}
+                  />
+                </li>
+              ))}
+            </ul>
+          </section>
         </main>
       </div>
     </div>

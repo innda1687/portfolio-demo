@@ -36,7 +36,7 @@ export function WorkCard({ href, cover, coverAlt = "", title, description, actio
       <Image
         src={cover}
         alt={coverAlt}
-        sizes="(max-width: 640px) 100vw, 33vw"
+        sizes="(max-width: 767px) 100vw, 591px"
         className="aspect-cover h-auto w-full rounded-card object-cover"
       />
       <div className="flex flex-col gap-2">

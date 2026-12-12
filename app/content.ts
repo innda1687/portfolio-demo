@@ -1,4 +1,4 @@
-/* Тексти першого екрана трьома мовами, перенесені зі старого проєкту. */
+/* Тексти головної сторінки трьома мовами. */
 import type { Language } from "@/components/LanguageSwitcher";
 
 export const BEHANCE = "https://www.behance.net/dianaluppu";
@@ -34,6 +34,16 @@ export const content = {
     expText: "60+ case studies across UX/UI, brand, and marketing, plus 30+ executive presentations.",
     designToolsLabel: "Design Tools",
     aiToolsLabel: "AI Tools",
+    workLabel: "01 / Portfolio",
+    workTitle: "Selected work",
+    workAside: "Projects",
+    viewWork: "View",
+    workTypes: {
+      logo: "Logo design",
+      packaging: "Packaging design",
+      ecommerce: "E-commerce website redesign",
+      dashboard: "Dashboard",
+    },
   },
   dk: {
     docTitle: "Diana Luppu — UX/UI- og brand-designer",
@@ -58,6 +68,16 @@ export const content = {
     expText: "60+ casestudier inden for UX/UI, brand og marketing samt 30+ præsentationer for ledelsen.",
     designToolsLabel: "Designværktøjer",
     aiToolsLabel: "AI-værktøjer",
+    workLabel: "01 / Portfolio",
+    workTitle: "Udvalgte arbejder",
+    workAside: "Projekter",
+    viewWork: "Se",
+    workTypes: {
+      logo: "Logodesign",
+      packaging: "Emballagedesign",
+      ecommerce: "Redesign af webshop",
+      dashboard: "Dashboard",
+    },
   },
   ua: {
     docTitle: "Діана Луппу — UX/UI- та бренд-дизайнерка",
@@ -82,5 +102,15 @@ export const content = {
     expText: "60+ кейсів з UX/UI, бренду та маркетингу й понад 30 презентацій для топменеджменту.",
     designToolsLabel: "Інструменти дизайну",
     aiToolsLabel: "AI-інструменти",
+    workLabel: "01 / Портфоліо",
+    workTitle: "Вибрані роботи",
+    workAside: "Проєкти",
+    viewWork: "Дивитись",
+    workTypes: {
+      logo: "Дизайн логотипа",
+      packaging: "Дизайн пакування",
+      ecommerce: "Редизайн інтернет-магазину",
+      dashboard: "Дашборд",
+    },
   },
 };
