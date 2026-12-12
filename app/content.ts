@@ -4,6 +4,8 @@ import type { Language } from "@/components/LanguageSwitcher";
 export const BEHANCE = "https://www.behance.net/dianaluppu";
 export const LINKEDIN = "https://www.linkedin.com/in/diana-luppu-190793200/";
 
+export const EMAIL = "innda1687@gmail.com";
+
 export const htmlLang: Record<Language, string> = { en: "en", dk: "da", ua: "uk" };
 
 /* Назви інструментів однакові всіма мовами. */
@@ -77,6 +79,11 @@ export const content = {
     reviewsAside: "3 recommendations",
     aboutLabel: "03 / About",
     aboutTitle: ["Started in newsrooms.", "Stayed for the layout."],
+    contactLabel: "04 / Contact",
+    contactTitle: "Have a project in mind?",
+    contactTitleAccent: "Let’s talk.",
+    contactText: "Tell me about your product, deck or campaign.",
+    tagline: ["Clear ideas.", "Considered design."],
     storyLabel: "The story so far",
     story:
       "I’m a Designer with more than seven years of experience in brand identity, digital product design, graphic design and visual communication. With experience from Danish IT companies and international projects, I work both strategically and hands-on from research and concept development to final visual identities, websites, prototypes and graphic materials. I communicate fluently in English and work confidently in international and cross-functional teams.",
@@ -137,6 +144,11 @@ export const content = {
     reviewsAside: "3 anbefalinger",
     aboutLabel: "03 / Om mig",
     aboutTitle: ["Jeg begyndte på redaktionen.", "Jeg blev for layoutets skyld."],
+    contactLabel: "04 / Kontakt",
+    contactTitle: "Har du et projekt i tankerne?",
+    contactTitleAccent: "Lad os tale.",
+    contactText: "Fortæl mig om dit produkt, din præsentation eller kampagne.",
+    tagline: ["Klare idéer.", "Gennemtænkt design."],
     storyLabel: "Historien indtil nu",
     story:
       "Jeg er designer med mere end syv års erfaring inden for brandidentitet, digitalt produktdesign, grafisk design og visuel kommunikation. Med erfaring fra danske it-virksomheder og internationale projekter arbejder jeg både strategisk og praktisk, fra research og konceptudvikling til færdige visuelle identiteter, hjemmesider, prototyper og grafiske materialer. Jeg kommunikerer flydende på engelsk og arbejder trygt i internationale og tværfaglige teams.",
@@ -197,6 +209,11 @@ export const content = {
     reviewsAside: "3 рекомендації",
     aboutLabel: "03 / Про мене",
     aboutTitle: ["Почала в редакціях.", "Залишилася заради верстки."],
+    contactLabel: "04 / Контакти",
+    contactTitle: "Маєте проєкт на думці?",
+    contactTitleAccent: "Поговорімо.",
+    contactText: "Розкажіть про ваш продукт, презентацію чи кампанію.",
+    tagline: ["Чіткі ідеї.", "Продуманий дизайн."],
     storyLabel: "Моя історія",
     story:
       "Я дизайнерка з понад сімома роками досвіду в айдентиці, дизайні цифрових продуктів, графічному дизайні та візуальних комунікаціях. Маю досвід роботи в данських IT-компаніях і на міжнародних проєктах, працюю і стратегічно, і руками: від досліджень та концепції до готових айдентик, сайтів, прототипів і графічних матеріалів. Вільно спілкуюся англійською й впевнено працюю в міжнародних кросфункціональних командах.",

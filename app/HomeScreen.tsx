@@ -11,6 +11,8 @@ import rainbowsoffers from "@/assets/rainbowsoffers.png";
 import smartgravity from "@/assets/smartgravity.png";
 import { Button } from "@/components/Button";
 import { CareerList } from "@/components/CareerList";
+import { ContactCard } from "@/components/ContactCard";
+import { Footer } from "@/components/Footer";
 import { InfoCard } from "@/components/InfoCard";
 import { LanguageSwitcher, type Language } from "@/components/LanguageSwitcher";
 import { Navigation } from "@/components/Navigation";
@@ -20,6 +22,7 @@ import { Toolkit } from "@/components/Toolkit";
 import { WorkCard } from "@/components/WorkCard";
 import {
   BEHANCE,
+  EMAIL,
   LINKEDIN,
   aiTools,
   career,
@@ -31,8 +34,8 @@ import {
   recommendations,
 } from "./content";
 
-/* Пункти меню ведуть до своїх блоків. Блоку контактів ще немає, тому «Contact» веде на профіль. */
-const navTargets = ["#work", "#reviews", "#about", LINKEDIN];
+/* Пункти меню ведуть до своїх блоків. */
+const navTargets = ["#work", "#reviews", "#about", "#contact"];
 
 /* Порядок як у макеті. Сторінок кейсів ще немає, тому картки ведуть на Behance. */
 const works = [
@@ -69,7 +72,7 @@ export function HomeScreen() {
             <ThemeToggle toDarkLabel={t.toDark} toLightLabel={t.toLight} />
             {/* На телефоні кнопка з такою самою дією вже є в головному блоці. */}
             <div className="hidden md:block">
-              <Button href={LINKEDIN} target="_blank" arrow>
+              <Button href={`mailto:${EMAIL}`} arrow>
                 {t.emailMe}
               </Button>
             </div>
@@ -98,7 +101,7 @@ export function HomeScreen() {
             </h1>
             <p className="mt-6 text-lead text-ink-muted">{t.intro}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Button href={LINKEDIN} target="_blank" variant="dark" arrow>
+              <Button href={`mailto:${EMAIL}`} variant="dark" arrow>
                 {t.emailMe}
               </Button>
               <Button href="#work" variant="secondary" arrow>
@@ -199,7 +202,29 @@ export function HomeScreen() {
               </div>
             </div>
           </section>
+
+          <section id="contact" aria-labelledby="contact-title" className="mt-section-sm lg:col-span-3">
+            <ContactCard
+              titleId="contact-title"
+              label={t.contactLabel}
+              title={t.contactTitle}
+              titleAccent={t.contactTitleAccent}
+              text={t.contactText}
+              email={EMAIL}
+              buttonLabel={t.emailMe}
+            />
+          </section>
         </main>
+
+        <Footer
+          wordmark="Luppu"
+          tagline={t.tagline}
+          copyright="© 2026 Diana Luppu"
+          links={[
+            { label: "Behance", href: BEHANCE },
+            { label: "LinkedIn", href: LINKEDIN },
+          ]}
+        />
       </div>
     </div>
   );
