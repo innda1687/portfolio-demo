@@ -10,6 +10,7 @@ import portrait from "@/assets/portrait.jpg";
 import rainbowsoffers from "@/assets/rainbowsoffers.png";
 import smartgravity from "@/assets/smartgravity.png";
 import { Button } from "@/components/Button";
+import { CareerList } from "@/components/CareerList";
 import { InfoCard } from "@/components/InfoCard";
 import { LanguageSwitcher, type Language } from "@/components/LanguageSwitcher";
 import { Navigation } from "@/components/Navigation";
@@ -17,10 +18,21 @@ import { RecommendationCard } from "@/components/RecommendationCard";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Toolkit } from "@/components/Toolkit";
 import { WorkCard } from "@/components/WorkCard";
-import { BEHANCE, LINKEDIN, aiTools, content, designTools, htmlLang, recommendations } from "./content";
+import {
+  BEHANCE,
+  LINKEDIN,
+  aiTools,
+  career,
+  careerYears,
+  content,
+  designTools,
+  htmlLang,
+  industries,
+  recommendations,
+} from "./content";
 
-/* «Work» і «Reviews» ведуть до своїх блоків. Інших розділів ще немає, тому решта веде на профілі. */
-const navTargets = ["#work", "#reviews", LINKEDIN, LINKEDIN];
+/* Пункти меню ведуть до своїх блоків. Блоку контактів ще немає, тому «Contact» веде на профіль. */
+const navTargets = ["#work", "#reviews", "#about", LINKEDIN];
 
 /* Порядок як у макеті. Сторінок кейсів ще немає, тому картки ведуть на Behance. */
 const works = [
@@ -162,6 +174,30 @@ export function HomeScreen() {
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section id="about" aria-labelledby="about-title" className="mt-section-sm lg:col-span-3">
+            <p className="font-mono text-label uppercase text-ink-muted">{t.aboutLabel}</p>
+            <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
+              <h2 id="about-title" className="text-heading text-ink">
+                {t.aboutTitle.map((line) => (
+                  <span key={line} className="block">
+                    {line}
+                  </span>
+                ))}
+              </h2>
+              <p className="font-mono text-label uppercase text-ink-muted">{careerYears}</p>
+            </div>
+            <div className="mt-8 grid gap-4 lg:grid-cols-5">
+              <div className="flex flex-col gap-6 rounded-card bg-surface p-8 lg:col-span-2">
+                <p className="font-mono text-label uppercase text-link">{t.storyLabel}</p>
+                <p className="text-lead text-ink-muted">{t.story}</p>
+                <p className="mt-auto font-mono text-label uppercase text-link">{industries}</p>
+              </div>
+              <div className="lg:col-span-3">
+                <CareerList jobs={career.map((job, index) => ({ ...job, ...t.jobs[index] }))} />
+              </div>
+            </div>
           </section>
         </main>
       </div>

@@ -35,6 +35,16 @@ export const recommendations = [
   },
 ] as const;
 
+/* Роки, посади й назви компаній однакові всіма мовами. */
+export const career = [
+  { period: "2021 — 2026", title: "UX/UI Designer" },
+  { period: "2022 — 2024", title: "Graphics & UX Specialist" },
+  { period: "2019 — 2020", title: "Graphic Designer" },
+  { period: "2012 — 2019", title: "Marketing & Design Specialist" },
+];
+export const careerYears = "2012 — 2026";
+export const industries = "IT outsourcing / SaaS / Fintech / Edtech / E-commerce";
+
 export const content = {
   en: {
     docTitle: "Diana Luppu — UX/UI & Brand Designer",
@@ -65,6 +75,29 @@ export const content = {
     reviewsLabel: "02 / Recommendations",
     reviewsTitle: "Kind words",
     reviewsAside: "3 recommendations",
+    aboutLabel: "03 / About",
+    aboutTitle: ["Started in newsrooms.", "Stayed for the layout."],
+    storyLabel: "The story so far",
+    story:
+      "I’m a Designer with more than seven years of experience in brand identity, digital product design, graphic design and visual communication. With experience from Danish IT companies and international projects, I work both strategically and hands-on from research and concept development to final visual identities, websites, prototypes and graphic materials. I communicate fluently in English and work confidently in international and cross-functional teams.",
+    jobs: [
+      {
+        place: "Global Teams, Denmark",
+        text: "Collaborated closely with Product, Development and QA teams to deliver end-to-end design solutions from initial concepts and user flows to high-fidelity prototypes and final implementation.",
+      },
+      {
+        place: "IOspect ApS, Denmark",
+        text: "Produced visualizations for the clients' apps, websites and print materials, played a pivotal role in developing a new visual identity for the company.",
+      },
+      {
+        place: "JVDR, Ukraine",
+        text: "Created impactful product visuals and descriptions that enhance brand presence and increase sales on Amazon.",
+      },
+      {
+        place: "Beauty Hub, Ukraine",
+        text: "Designed visually appealing layouts for editorial articles, advertising spreads and covers, combining strong visual design with readability and consistent brand style.",
+      },
+    ],
     viewWork: "View",
     workTypes: {
       logo: "Logo design",
@@ -102,6 +135,29 @@ export const content = {
     reviewsLabel: "02 / Anbefalinger",
     reviewsTitle: "Pæne ord",
     reviewsAside: "3 anbefalinger",
+    aboutLabel: "03 / Om mig",
+    aboutTitle: ["Jeg begyndte på redaktionen.", "Jeg blev for layoutets skyld."],
+    storyLabel: "Historien indtil nu",
+    story:
+      "Jeg er designer med mere end syv års erfaring inden for brandidentitet, digitalt produktdesign, grafisk design og visuel kommunikation. Med erfaring fra danske it-virksomheder og internationale projekter arbejder jeg både strategisk og praktisk, fra research og konceptudvikling til færdige visuelle identiteter, hjemmesider, prototyper og grafiske materialer. Jeg kommunikerer flydende på engelsk og arbejder trygt i internationale og tværfaglige teams.",
+    jobs: [
+      {
+        place: "Global Teams, Danmark",
+        text: "Tæt samarbejde med produkt-, udviklings- og QA-teams om at levere designløsninger hele vejen fra de første koncepter og brugerflows til high-fidelity-prototyper og endelig implementering.",
+      },
+      {
+        place: "IOspect ApS, Danmark",
+        text: "Lavede visualiseringer til kundernes apps, hjemmesider og tryksager og spillede en central rolle i udviklingen af virksomhedens nye visuelle identitet.",
+      },
+      {
+        place: "JVDR, Ukraine",
+        text: "Skabte stærke produktvisualer og beskrivelser, der styrker brandet og øger salget på Amazon.",
+      },
+      {
+        place: "Beauty Hub, Ukraine",
+        text: "Designede indbydende layouts til redaktionelle artikler, annonceopslag og forsider med stærkt visuelt design, god læsbarhed og en ensartet brandstil.",
+      },
+    ],
     viewWork: "Se",
     workTypes: {
       logo: "Logodesign",
@@ -139,6 +195,29 @@ export const content = {
     reviewsLabel: "02 / Рекомендації",
     reviewsTitle: "Теплі слова",
     reviewsAside: "3 рекомендації",
+    aboutLabel: "03 / Про мене",
+    aboutTitle: ["Почала в редакціях.", "Залишилася заради верстки."],
+    storyLabel: "Моя історія",
+    story:
+      "Я дизайнерка з понад сімома роками досвіду в айдентиці, дизайні цифрових продуктів, графічному дизайні та візуальних комунікаціях. Маю досвід роботи в данських IT-компаніях і на міжнародних проєктах, працюю і стратегічно, і руками: від досліджень та концепції до готових айдентик, сайтів, прототипів і графічних матеріалів. Вільно спілкуюся англійською й впевнено працюю в міжнародних кросфункціональних командах.",
+    jobs: [
+      {
+        place: "Global Teams, Данія",
+        text: "Тісно співпрацювала з командами Product, розробки та QA, створюючи дизайн-рішення повного циклу: від перших концепцій і користувацьких флоу до hi-fi прототипів і фінальної реалізації.",
+      },
+      {
+        place: "IOspect ApS, Данія",
+        text: "Створювала візуалізації для застосунків, сайтів і друкованих матеріалів клієнтів, відіграла ключову роль у розробці нової айдентики компанії.",
+      },
+      {
+        place: "JVDR, Україна",
+        text: "Створювала виразні візуали й описи товарів, які посилюють бренд і збільшують продажі на Amazon.",
+      },
+      {
+        place: "Beauty Hub, Україна",
+        text: "Верстала привабливі макети редакційних статей, рекламних розворотів та обкладинок, поєднуючи сильний візуал із читабельністю та єдиним стилем бренду.",
+      },
+    ],
     viewWork: "Дивитись",
     workTypes: {
       logo: "Дизайн логотипа",
