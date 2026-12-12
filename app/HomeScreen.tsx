@@ -13,13 +13,14 @@ import { Button } from "@/components/Button";
 import { InfoCard } from "@/components/InfoCard";
 import { LanguageSwitcher, type Language } from "@/components/LanguageSwitcher";
 import { Navigation } from "@/components/Navigation";
+import { RecommendationCard } from "@/components/RecommendationCard";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Toolkit } from "@/components/Toolkit";
 import { WorkCard } from "@/components/WorkCard";
-import { BEHANCE, LINKEDIN, aiTools, content, designTools, htmlLang } from "./content";
+import { BEHANCE, LINKEDIN, aiTools, content, designTools, htmlLang, recommendations } from "./content";
 
-/* «Work» веде до кейсів. Інших розділів ще немає, тому решта пунктів веде на профілі. */
-const navTargets = ["#work", LINKEDIN, LINKEDIN, LINKEDIN];
+/* «Work» і «Reviews» ведуть до своїх блоків. Інших розділів ще немає, тому решта веде на профілі. */
+const navTargets = ["#work", "#reviews", LINKEDIN, LINKEDIN];
 
 /* Порядок як у макеті. Сторінок кейсів ще немає, тому картки ведуть на Behance. */
 const works = [
@@ -141,6 +142,23 @@ export function HomeScreen() {
                     title={`${work.name} · ${t.workTypes[work.type]}`}
                     actionLabel={t.viewWork}
                   />
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section id="reviews" aria-labelledby="reviews-title" className="mt-section-sm lg:col-span-3">
+            <p className="font-mono text-label uppercase text-ink-muted">{t.reviewsLabel}</p>
+            <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
+              <h2 id="reviews-title" className="text-heading text-ink">
+                {t.reviewsTitle}
+              </h2>
+              <p className="font-mono text-label uppercase text-ink-muted">{t.reviewsAside}</p>
+            </div>
+            <ul className="mt-8 grid gap-4 lg:grid-cols-3">
+              {recommendations.map((item) => (
+                <li key={item.name}>
+                  <RecommendationCard {...item} lang="en" />
                 </li>
               ))}
             </ul>

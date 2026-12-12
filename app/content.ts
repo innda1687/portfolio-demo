@@ -10,6 +10,31 @@ export const htmlLang: Record<Language, string> = { en: "en", dk: "da", ua: "uk"
 export const designTools = ["Figma", "Photoshop", "Illustrator", "Adobe Creative Cloud"];
 export const aiTools = ["Midjourney", "Claude", "Adobe Firefly", "Magnific AI"];
 
+/* Відгуки дослівно з макета. Чужі слова не перекладаємо: вони англійською всіма мовами. */
+export const recommendations = [
+  {
+    tone: "sage",
+    name: "Ariel S.",
+    role: "Director of Growth · USA",
+    highlight: "She listened carefully to feedback, paid close attention to detail and helped strengthen the final products.",
+    text: "I had the opportunity to work with Diana when she was part of the Development team and collaborated with us on the designs for our products. She was a creative and thoughtful partner who could take our ideas and turn them into clear, polished visual designs. She listened carefully to feedback, paid close attention to detail, and helped strengthen the final products. Diana’s collaborative approach made working with her easy, and I would gladly recommend her to any team looking for a talented graphic designer.",
+  },
+  {
+    tone: "plain",
+    name: "Jan Høilund Christensen",
+    role: "CEO - IOspect · Denmark",
+    highlight: "Her keen eye for detail and ability to translate abstract concepts into visually captivating designs have greatly enhanced the aesthetic appeal and user experience of our products.",
+    text: "Throughout her tenure, Diana has consistently demonstrated an exceptional level of creativity, skill, and dedication to her work, making her an invaluable asset to our team. Diana's talent as a designer shines through in every project she undertakes.",
+  },
+  {
+    tone: "sand",
+    name: "Jonas Skov Lykke",
+    role: "IT Architect & Owner of SkovLykke Solutions · Denmark",
+    highlight: "Diana has shown strong independence, reliability, and the ability to drive design tasks forward with minimal supervision.",
+    text: "More recently, we collaborated on a project for a Danish school, where Diana designed a completely new website from scratch using Figma, with implementation in WordPress (Elementor). She quickly understood the needs, proposed multiple strong design directions, and iterated based on feedback – all while maintaining a high level of detail and usability.",
+  },
+] as const;
+
 export const content = {
   en: {
     docTitle: "Diana Luppu — UX/UI & Brand Designer",
@@ -37,6 +62,9 @@ export const content = {
     workLabel: "01 / Portfolio",
     workTitle: "Selected work",
     workAside: "Projects",
+    reviewsLabel: "02 / Recommendations",
+    reviewsTitle: "Kind words",
+    reviewsAside: "3 recommendations",
     viewWork: "View",
     workTypes: {
       logo: "Logo design",
@@ -71,6 +99,9 @@ export const content = {
     workLabel: "01 / Portfolio",
     workTitle: "Udvalgte arbejder",
     workAside: "Projekter",
+    reviewsLabel: "02 / Anbefalinger",
+    reviewsTitle: "Pæne ord",
+    reviewsAside: "3 anbefalinger",
     viewWork: "Se",
     workTypes: {
       logo: "Logodesign",
@@ -105,6 +136,9 @@ export const content = {
     workLabel: "01 / Портфоліо",
     workTitle: "Вибрані роботи",
     workAside: "Проєкти",
+    reviewsLabel: "02 / Рекомендації",
+    reviewsTitle: "Теплі слова",
+    reviewsAside: "3 рекомендації",
     viewWork: "Дивитись",
     workTypes: {
       logo: "Дизайн логотипа",
