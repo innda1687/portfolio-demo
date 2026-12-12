@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import bleghule from "@/assets/bleghule.png";
 import legore from "@/assets/legore.png";
 import moli from "@/assets/moli.png";
@@ -12,6 +12,7 @@ import smartgravity from "@/assets/smartgravity.png";
 import { Button } from "@/components/Button";
 import { CareerList } from "@/components/CareerList";
 import { ContactCard } from "@/components/ContactCard";
+import { FloatingMenu } from "@/components/FloatingMenu";
 import { Footer } from "@/components/Footer";
 import { InfoCard } from "@/components/InfoCard";
 import { LanguageSwitcher, type Language } from "@/components/LanguageSwitcher";
@@ -50,6 +51,18 @@ const works = [
 export function HomeScreen() {
   const [language, setLanguage] = useState<Language>("en");
   const t = content[language];
+  const navItems = t.nav.map((label, index) => ({ label, href: navTargets[index] }));
+
+  /* Плаваюче меню зʼявляється, щойно шапка повністю зникла з екрана. */
+  const headerRef = useRef<HTMLElement>(null);
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+    const observer = new IntersectionObserver(([entry]) => setScrolled(!entry.isIntersecting));
+    observer.observe(header);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     document.documentElement.lang = htmlLang[language];
@@ -57,13 +70,23 @@ export function HomeScreen() {
   }, [language, t.docTitle]);
 
   return (
-    <div className="px-4 pb-8 md:px-8">
+    <div id="top" className="px-4 pb-8 md:px-8">
+      <FloatingMenu
+        visible={scrolled}
+        name="Diana Luppu"
+        items={navItems}
+        menuLabel={t.menu}
+        action={{ label: t.emailMe, href: `mailto:${EMAIL}` }}
+      />
       <div className="mx-auto max-w-content">
-        <header className="flex flex-wrap items-center justify-between gap-4 py-8">
+        <header
+          ref={headerRef}
+          className="mt-3 mb-4 flex flex-wrap items-center justify-between gap-4 rounded-card bg-surface py-2 pr-2 pl-6 lg:rounded-control"
+        >
           <p className="order-1 text-title whitespace-nowrap text-ink">Diana Luppu</p>
           <div className="order-2 md:order-3 lg:order-2">
             <Navigation
-              items={t.nav.map((label, index) => ({ label, href: navTargets[index] }))}
+              items={navItems}
               menuLabel={t.menu}
             />
           </div>
@@ -140,7 +163,7 @@ export function HomeScreen() {
             />
           </div>
 
-          <section id="work" aria-labelledby="work-title" className="mt-section-sm lg:col-span-3">
+          <section id="work" aria-labelledby="work-title" className="mt-section-sm scroll-mt-section lg:col-span-3">
             <p className="font-mono text-label uppercase text-ink-muted">{t.workLabel}</p>
             <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
               <h2 id="work-title" className="text-heading text-ink">
@@ -162,7 +185,7 @@ export function HomeScreen() {
             </ul>
           </section>
 
-          <section id="reviews" aria-labelledby="reviews-title" className="mt-section-sm lg:col-span-3">
+          <section id="reviews" aria-labelledby="reviews-title" className="mt-section-sm scroll-mt-section lg:col-span-3">
             <p className="font-mono text-label uppercase text-ink-muted">{t.reviewsLabel}</p>
             <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
               <h2 id="reviews-title" className="text-heading text-ink">
@@ -179,7 +202,7 @@ export function HomeScreen() {
             </ul>
           </section>
 
-          <section id="about" aria-labelledby="about-title" className="mt-section-sm lg:col-span-3">
+          <section id="about" aria-labelledby="about-title" className="mt-section-sm scroll-mt-section lg:col-span-3">
             <p className="font-mono text-label uppercase text-ink-muted">{t.aboutLabel}</p>
             <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
               <h2 id="about-title" className="text-heading text-ink">
@@ -203,7 +226,7 @@ export function HomeScreen() {
             </div>
           </section>
 
-          <section id="contact" aria-labelledby="contact-title" className="mt-section-sm lg:col-span-3">
+          <section id="contact" aria-labelledby="contact-title" className="mt-section-sm scroll-mt-section lg:col-span-3">
             <ContactCard
               titleId="contact-title"
               label={t.contactLabel}
