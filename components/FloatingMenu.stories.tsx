@@ -1,6 +1,19 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { Button } from "./Button";
 import { FloatingMenu } from "./FloatingMenu";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { navigationItems } from "./Navigation";
+import { ThemeToggle } from "./ThemeToggle";
+
+const sampleControls = (
+  <>
+    <LanguageSwitcher value="en" />
+    <ThemeToggle />
+    <Button href="mailto:name@example.com" arrow>
+      Email me
+    </Button>
+  </>
+);
 
 const description = `
 Плаваюча капсула з меню: зʼявляється вгорі екрана, коли шапка сторінки вже прокручена.
@@ -10,18 +23,18 @@ const description = `
 | Параметр | Значення | За замовчуванням |
 | --- | --- | --- |
 | \`visible\` | показана чи схована | обовʼязковий |
-| \`name\` | імʼя, видно лише на вузькому екрані | обовʼязковий |
+| \`name\` | імʼя, веде на початок сторінки | обовʼязковий |
 | \`items\` | пункти меню, як у \`Navigation\` | обовʼязковий |
 | \`menuLabel\` | назва кнопки меню на вузькому екрані | обовʼязковий |
-| \`action\` | кнопка: \`label\` і \`href\`, видно лише на широкому екрані | обовʼязковий |
+| \`controls\` | те саме, що праворуч у шапці: мови, тема, кнопка; на телефоні сховане | обовʼязковий |
 
 ### Варіанти і стани
 
-Показана й схована. На широкому екрані пункти й кнопка, на вузькому імʼя та кнопка меню. Hover і focus мають пункти та кнопки.
+Показана й схована. Вигляд як у шапки сторінки: імʼя, пункти, перемикачі й кнопка; на телефоні лише імʼя та кнопка меню. Hover і focus мають пункти та кнопки.
 
 ### Токени
 
-\`surface\`, \`line\`, \`ink\`, \`text-title\`, \`rounded-control\`, відступи 2, 3, 4 і 6.
+\`surface\`, \`ink\`, \`text-title\`, \`rounded-card\`, \`rounded-control\`, ширина \`max-w-content\`, відступи 2, 3, 4 і 6.
 
 ### Коли використовувати
 
@@ -33,7 +46,7 @@ const description = `
 \`\`\`tsx
 import { FloatingMenu } from "@/components/FloatingMenu";
 
-<FloatingMenu visible name="…" items={items} menuLabel="Menu" action={{ label: "Email me", href: "mailto:…" }} />
+<FloatingMenu visible name="…" items={items} menuLabel="Menu" controls={<ThemeToggle />} />
 \`\`\`
 `;
 
@@ -49,14 +62,14 @@ const meta = {
     name: { control: "text" },
     menuLabel: { control: "text" },
     items: { control: "object" },
-    action: { control: "object" },
+    controls: { control: false },
   },
   args: {
     visible: true,
     name: "Diana Luppu",
     items: navigationItems,
     menuLabel: "Menu",
-    action: { label: "Email me", href: "mailto:name@example.com" },
+    controls: sampleControls,
   },
 } satisfies Meta<typeof FloatingMenu>;
 

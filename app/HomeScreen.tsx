@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import bleghule from "@/assets/bleghule.png";
 import legore from "@/assets/legore.png";
 import moli from "@/assets/moli.png";
@@ -9,6 +9,7 @@ import optim8 from "@/assets/optim8.png";
 import portrait from "@/assets/portrait.jpg";
 import rainbowsoffers from "@/assets/rainbowsoffers.png";
 import smartgravity from "@/assets/smartgravity.png";
+import { BottomSheet } from "@/components/BottomSheet";
 import { Button } from "@/components/Button";
 import { CareerList } from "@/components/CareerList";
 import { ContactCard } from "@/components/ContactCard";
@@ -21,6 +22,7 @@ import { RecommendationCard } from "@/components/RecommendationCard";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Toolkit } from "@/components/Toolkit";
 import { WorkCard } from "@/components/WorkCard";
+import { RequestForm } from "./RequestForm";
 import {
   BEHANCE,
   EMAIL,
@@ -52,6 +54,21 @@ export function HomeScreen() {
   const [language, setLanguage] = useState<Language>("en");
   const t = content[language];
   const navItems = t.nav.map((label, index) => ({ label, href: navTargets[index] }));
+  /* Ті самі елементи стоять у шапці й у плаваючому меню. */
+  const headerControls = (action: ReactNode) => (
+    <>
+      <LanguageSwitcher value={language} onChange={setLanguage} label={t.langLabel} />
+      <ThemeToggle toDarkLabel={t.toDark} toLightLabel={t.toLight} />
+      {action}
+    </>
+  );
+  /* Рядок біля кнопок заявки: той самий статус, що й у картці вгорі. */
+  const availability = (
+    <p className="flex items-center gap-2 text-body text-ink">
+      <span aria-hidden="true" className="size-2 rounded-control bg-success-dot" />
+      {t.statusTitle.join(" ")}
+    </p>
+  );
 
   /* Плаваюче меню зʼявляється, щойно шапка повністю зникла з екрана. */
   const headerRef = useRef<HTMLElement>(null);
@@ -76,7 +93,11 @@ export function HomeScreen() {
         name="Diana Luppu"
         items={navItems}
         menuLabel={t.menu}
-        action={{ label: t.emailMe, href: `mailto:${EMAIL}` }}
+        controls={headerControls(
+          <Button href={`mailto:${EMAIL}`} arrow>
+            {t.emailMe}
+          </Button>,
+        )}
       />
       <div className="mx-auto max-w-content">
         <header
@@ -91,14 +112,14 @@ export function HomeScreen() {
             />
           </div>
           <div className="order-3 flex w-full items-center gap-3 md:order-2 md:ml-auto md:w-auto lg:order-3 lg:ml-0 lg:gap-6">
-            <LanguageSwitcher value={language} onChange={setLanguage} label={t.langLabel} />
-            <ThemeToggle toDarkLabel={t.toDark} toLightLabel={t.toLight} />
-            {/* На телефоні кнопка з такою самою дією вже є в головному блоці. */}
-            <div className="hidden md:block">
-              <Button href={`mailto:${EMAIL}`} arrow>
-                {t.emailMe}
-              </Button>
-            </div>
+            {headerControls(
+              /* На телефоні кнопка з такою самою дією вже є в головному блоці. */
+              <div className="hidden md:block">
+                <Button href={`mailto:${EMAIL}`} arrow>
+                  {t.emailMe}
+                </Button>
+              </div>,
+            )}
           </div>
         </header>
 
@@ -226,7 +247,11 @@ export function HomeScreen() {
             </div>
           </section>
 
-          <section id="contact" aria-labelledby="contact-title" className="mt-section-sm scroll-mt-section lg:col-span-3">
+          <section
+            id="contact"
+            aria-labelledby="contact-title"
+            className="mt-section-sm scroll-mt-section lg:col-span-3"
+          >
             <ContactCard
               titleId="contact-title"
               label={t.contactLabel}
@@ -234,8 +259,32 @@ export function HomeScreen() {
               titleAccent={t.contactTitleAccent}
               text={t.contactText}
               email={EMAIL}
-              buttonLabel={t.emailMe}
-            />
+              linkedinHref={LINKEDIN}
+              copyLabel={t.copyEmail}
+              copiedLabel={t.copied}
+            >
+              <BottomSheet
+                triggerLabel={t.form.bookCall}
+                title={t.form.sheetTitle}
+                closeLabel={t.form.close}
+                note={availability}
+                intro={
+                  <>
+                    <p className="text-lead text-ink-muted">{t.form.sheetText}</p>
+                    <p className="flex flex-wrap gap-4 text-lead">
+                      <a href={`mailto:${EMAIL}`} className="underline">
+                        {t.emailMe}
+                      </a>
+                      <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className="underline">
+                        LinkedIn
+                      </a>
+                    </p>
+                  </>
+                }
+              >
+                <RequestForm t={t.form} note={availability} />
+              </BottomSheet>
+            </ContactCard>
           </section>
         </main>
 

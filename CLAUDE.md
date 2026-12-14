@@ -20,7 +20,7 @@
 
 Значення живуть тільки в `@theme` у `app/globals.css`. Перегляд: `npm run storybook`, сторінка Foundations/Tokens.
 
-- Фони й лінії: `canvas`, `surface`, `surface-sage`, `surface-sand`, `surface-muted`, `line`.
+- Фони й лінії: `canvas`, `surface`, `surface-sage`, `surface-sand`, `surface-muted`, `line`; `surface-contact` — темна картка контактів (однакова в обох темах).
 - Текст: `ink`, `ink-muted`; на головній кнопці фон `inverse`, текст `on-inverse`.
 - Акцент: `accent` — декор і заливка основної кнопки (`accent-hover` при наведенні, текст `on-accent`); для акцентного тексту `accent-text`.
 - Стани: `danger`, `success`, `success-dot`; фон позначки статусу `status`, пульсація `animate-status-pulse`.
@@ -36,7 +36,7 @@
 Лежать у `components/`, поруч у кожного одна історія з Controls і docs. Параметри й приклади: Storybook, вкладка Docs. Перш ніж робити новий елемент, перевір, чи немає готового.
 
 - `Button` — дії й помітні переходи; `primary` / `secondary` / `dark` / `link`, `md` / `lg`.
-- `FormField` — поле форми з підписом і станом помилки.
+- `FormField` — поле форми з підписом і станом помилки; `multiline` для повідомлення, `variant="filled"` із підписом усередині, `id` для посилань зі зведення помилок, `errorPrefix` (прихований, типово «Помилка:») перекладається; `hint` — підказка під полем.
 - `WorkCard` — клікабельна картка роботи; обкладинки з `assets/`.
 - `Navigation` — меню сайту; на вузькому екрані кнопка з меню поверх сторінки.
 - `LanguageSwitcher` — перемикач EN / DK / UA.
@@ -45,11 +45,21 @@
 - `Toolkit` — групи інструментів із чипами.
 - `RecommendationCard` — картка відгуку; `sage` / `plain` / `sand`.
 - `CareerList` — досвід роботи з роками.
-- `ContactCard` — темна картка з поштою й кнопкою (`data-theme="dark"` усередині, тож темна в обох темах).
+- `ContactCard` — темна картка контактів з поштою, кнопкою LinkedIn і копіюванням пошти; головна кнопка передається як `children`.
+- `BottomSheet` — кнопка й панель знизу з формою заявки.
 - `Footer` — підвал: великий напис, гасло, посилання на профілі.
 - `FloatingMenu` — плаваюча капсула з меню, коли шапка прокручена; блоки з пунктів меню мають `scroll-mt-section`.
 
 Головний екран: `app/HomeScreen.tsx`, тексти трьома мовами в `app/content.ts`.
+
+## Форма заявки
+
+- Форма: `app/RequestForm.tsx`, відкривається панеллю знизу в секції `#contact`.
+- Серверна функція (Server Action): `sendRequest` у `app/actions.ts`. Там перевірки полів і пастка для ботів.
+- Лист надсилається через Resend (пакет `resend`). Будь-яка помилка: успіх не показуємо, введене лишається, причина в `console.error` на сервері.
+- Ключ у змінній `RESEND_API_KEY`: локально в `.env.local`, на сайті в налаштуваннях Vercel. У код ключ не записуємо.
+- Отримувач заявок: змінна `CONTACT_EMAIL`; якщо її немає, пошта з `app/content.ts`. Поки відправник `onboarding@resend.dev`, отримувач має бути поштою акаунта Resend.
+- Файли `.env*` не відкриваємо й не читаємо; у Git вони не потрапляють.
 
 ## Правила
 

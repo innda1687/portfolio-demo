@@ -21,6 +21,7 @@
   --color-line: #d9cfd6;
 
   /* Текст */
+  --color-surface-contact: #263142;
   --color-ink: #302631;
   --color-ink-muted: #6c616e;
   --color-inverse: #302631;
@@ -119,12 +120,12 @@
 /* Темна тема: ті самі назви, інші значення. */
 [data-theme="dark"] {
   color-scheme: dark;
-  --color-canvas: #263142;
-  --color-surface: #2f3b4e;
-  --color-surface-sage: #2f3b4e;
-  --color-surface-sand: #2f3b4e;
-  --color-surface-muted: #374151;
-  --color-line: #515a68;
+  --color-canvas: #171d28;
+  --color-surface: #212938;
+  --color-surface-sage: #212938;
+  --color-surface-sand: #212938;
+  --color-surface-muted: #2b3445;
+  --color-line: #3b4556;
   --color-ink: #ffffff;
   --color-ink-muted: #c9cfda;
   --color-inverse: #939588;
@@ -153,5 +154,18 @@
   :focus-visible {
     outline: 2px solid var(--color-ink);
     outline-offset: 2px;
+  }
+
+  /* Затемнення під панеллю; сторінка під нею не прокручується. */
+  dialog::backdrop {
+    background: color-mix(in srgb, var(--color-ink) 40%, transparent);
+  }
+
+  [data-theme="dark"] dialog::backdrop {
+    background: color-mix(in srgb, var(--color-canvas) 70%, transparent);
+  }
+
+  html:has(dialog:modal) {
+    overflow: hidden;
   }
 }
