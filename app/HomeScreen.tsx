@@ -35,6 +35,7 @@ import {
   htmlLang,
   industries,
   recommendations,
+  recommendationTranslations,
 } from "./content";
 
 /* Пункти меню ведуть до своїх блоків. */
@@ -215,9 +216,12 @@ export function HomeScreen() {
               <p className="font-mono text-label uppercase text-ink-muted">{t.reviewsAside}</p>
             </div>
             <ul className="mt-8 grid gap-4 lg:grid-cols-3">
-              {recommendations.map((item) => (
+              {recommendations.map((item, index) => (
                 <li key={item.name}>
-                  <RecommendationCard {...item} lang="en" />
+                  <RecommendationCard
+                    {...item}
+                    {...(language === "en" ? { lang: "en" } : recommendationTranslations[language][index])}
+                  />
                 </li>
               ))}
             </ul>

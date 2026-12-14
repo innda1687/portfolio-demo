@@ -12,7 +12,7 @@ export const htmlLang: Record<Language, string> = { en: "en", dk: "da", ua: "uk"
 export const designTools = ["Figma", "Photoshop", "Illustrator", "Adobe Creative Cloud"];
 export const aiTools = ["Midjourney", "Claude", "Adobe Firefly", "Magnific AI"];
 
-/* Відгуки дослівно з макета. Чужі слова не перекладаємо: вони англійською всіма мовами. */
+/* Відгуки англійською дослівно з макета: це оригінал. Переклади нижче, у recommendationTranslations. */
 export const recommendations = [
   {
     tone: "sage",
@@ -36,6 +36,44 @@ export const recommendations = [
     text: "More recently, we collaborated on a project for a Danish school, where Diana designed a completely new website from scratch using Figma, with implementation in WordPress (Elementor). She quickly understood the needs, proposed multiple strong design directions, and iterated based on feedback – all while maintaining a high level of detail and usability.",
   },
 ] as const;
+
+/* Переклади відгуків у тому ж порядку, що й recommendations. */
+export const recommendationTranslations = {
+  dk: [
+    {
+      role: "Director of Growth · USA",
+      highlight: "Hun lyttede opmærksomt til feedback, havde stor sans for detaljen og var med til at styrke de færdige produkter.",
+      text: "Jeg havde fornøjelsen af at arbejde sammen med Diana, da hun var en del af udviklingsteamet og samarbejdede med os om design til vores produkter. Hun var en kreativ og opmærksom samarbejdspartner, der kunne tage vores idéer og gøre dem til klare, gennemarbejdede visuelle designs. Hun lyttede opmærksomt til feedback, havde stor sans for detaljen og var med til at styrke de færdige produkter. Dianas samarbejdende tilgang gjorde det nemt at arbejde med hende, og jeg vil gerne anbefale hende til ethvert team, der søger en talentfuld grafisk designer.",
+    },
+    {
+      role: "CEO - IOspect · Danmark",
+      highlight: "Hendes skarpe øje for detaljer og evne til at oversætte abstrakte koncepter til visuelt fængende design har i høj grad forbedret æstetikken og brugeroplevelsen af vores produkter.",
+      text: "Gennem hele hendes ansættelse har Diana konsekvent demonstreret en ekstraordinær grad af kreativitet, færdighed og dedikation til sit arbejde, hvilket gør hende til en uvurderlig ressource for vores team. Dianas talent som designer skinner igennem i hvert eneste projekt, hun påtager sig.",
+    },
+    {
+      role: "IT-arkitekt og indehaver af SkovLykke Solutions · Danmark",
+      highlight: "Diana har vist stor selvstændighed, pålidelighed og evne til at drive designopgaver fremad med minimal opfølgning.",
+      text: "Senest samarbejdede vi om et projekt for en dansk skole, hvor Diana designede en helt ny hjemmeside fra bunden i Figma, implementeret i WordPress (Elementor). Hun forstod hurtigt behovene, foreslog flere stærke designretninger og arbejdede videre ud fra feedback – alt sammen med et højt niveau af detaljer og brugervenlighed.",
+    },
+  ],
+  ua: [
+    {
+      role: "Director of Growth · США",
+      highlight: "Вона уважно прислухалася до відгуків, пильнувала деталі й допомагала зробити кінцеві продукти сильнішими.",
+      text: "Мені випала нагода працювати з Діаною, коли вона була в команді розробки й співпрацювала з нами над дизайном наших продуктів. Вона була креативним і вдумливим партнером, який умів перетворювати наші ідеї на ясні, довершені візуальні рішення. Вона уважно прислухалася до відгуків, пильнувала деталі й допомагала зробити кінцеві продукти сильнішими. Завдяки відкритості Діани до співпраці працювати з нею було легко, і я з радістю рекомендую її будь-якій команді, що шукає талановиту графічну дизайнерку.",
+    },
+    {
+      role: "CEO - IOspect · Данія",
+      highlight: "Її гостре око до деталей і вміння перетворювати абстрактні концепції на візуально привабливі рішення значно покращили естетику та користувацький досвід наших продуктів.",
+      text: "Упродовж усієї роботи в нас Діана незмінно демонструвала винятковий рівень креативності, майстерності та відданості справі, що робить її безцінним членом нашої команди. Талант Діани як дизайнерки помітний у кожному проєкті, за який вона береться.",
+    },
+    {
+      role: "IT-архітектор, власник SkovLykke Solutions · Данія",
+      highlight: "Діана показала значну самостійність, надійність і здатність рухати дизайнерські завдання вперед з мінімальним наглядом.",
+      text: "Нещодавно ми співпрацювали над проєктом для данської школи: Діана з нуля спроєктувала в Figma цілком новий сайт, який реалізували у WordPress (Elementor). Вона швидко зрозуміла потреби, запропонувала кілька сильних напрямів дизайну й доопрацьовувала їх за відгуками – і все це з високою увагою до деталей та зручності.",
+    },
+  ],
+};
 
 /* Роки, посади й назви компаній однакові всіма мовами. */
 export const career = [
@@ -164,7 +202,7 @@ export const content = {
     workAside: "Projekter",
     reviewsLabel: "02 / Anbefalinger",
     reviewsTitle: "Pæne ord",
-    reviewsAside: "3 anbefalinger",
+    reviewsAside: "3 anbefalinger · oversat fra engelsk",
     aboutLabel: "03 / Om mig",
     aboutTitle: ["Jeg begyndte på redaktionen.", "Jeg blev for layoutets skyld."],
     contactLabel: "04 / Kontakt",
@@ -251,7 +289,7 @@ export const content = {
     workAside: "Проєкти",
     reviewsLabel: "02 / Рекомендації",
     reviewsTitle: "Теплі слова",
-    reviewsAside: "3 рекомендації",
+    reviewsAside: "3 рекомендації · переклад з англійської",
     aboutLabel: "03 / Про мене",
     aboutTitle: ["Почала в редакціях.", "Залишилася заради верстки."],
     contactLabel: "04 / Контакти",
