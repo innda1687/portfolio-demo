@@ -120,7 +120,7 @@ export const content = {
     contactLabel: "04 / Contact",
     contactTitle: "Have a project in mind?",
     contactTitleAccent: "Let’s talk.",
-    contactText: "Tell me about your product, deck or campaign.",
+    contactText: "Share what you’re building and where you need design help.",
     copyEmail: "Copy",
     copied: "Copied",
     /* Тексти форми — чернетка всіма мовами: таблиці ще немає. */
@@ -208,7 +208,7 @@ export const content = {
     contactLabel: "04 / Kontakt",
     contactTitle: "Har du et projekt i tankerne?",
     contactTitleAccent: "Lad os tale.",
-    contactText: "Fortæl mig om dit produkt, din præsentation eller kampagne.",
+    contactText: "Fortæl mig, hvad du bygger, og hvor du har brug for hjælp til design.",
     copyEmail: "Kopiér",
     copied: "Kopieret",
     form: {
@@ -296,7 +296,7 @@ export const content = {
     contactLabel: "04 / Контакти",
     contactTitle: "Маєте проєкт на думці?",
     contactTitleAccent: "Поговорімо.",
-    contactText: "Розкажіть про ваш продукт, презентацію чи кампанію.",
+    contactText: "Розкажіть, що ви створюєте і де потрібна допомога з дизайном.",
     copyEmail: "Копіювати",
     copied: "Скопійовано",
     form: {
