@@ -66,7 +66,10 @@ export function HomeScreen() {
   /* Рядок біля кнопок заявки: той самий статус, що й у картці вгорі. */
   const availability = (
     <p className="flex items-center gap-2 text-body text-ink">
-      <span aria-hidden="true" className="size-2 rounded-control bg-success-dot" />
+      <span aria-hidden="true" className="relative size-2 rounded-control bg-success-dot">
+        {/* Хвиля навколо крапки, як у картці вгорі; вимкнена, якщо людина просить менше руху. */}
+        <span className="absolute inset-0 rounded-control bg-success-dot opacity-0 motion-safe:animate-status-pulse" />
+      </span>
       {t.statusTitle.join(" ")}
     </p>
   );
