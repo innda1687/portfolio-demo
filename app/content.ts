@@ -121,8 +121,6 @@ export const content = {
     contactTitle: "Have a project in mind?",
     contactTitleAccent: "Let’s talk.",
     contactText: "Share what you’re building and where you need design help.",
-    copyEmail: "Copy",
-    copied: "Copied",
     /* Тексти форми — чернетка всіма мовами: таблиці ще немає. */
     form: {
       labels: { name: "Name", email: "Email", message: "Message" },
@@ -209,8 +207,6 @@ export const content = {
     contactTitle: "Har du et projekt i tankerne?",
     contactTitleAccent: "Lad os tale.",
     contactText: "Fortæl mig, hvad du bygger, og hvor du har brug for hjælp til design.",
-    copyEmail: "Kopiér",
-    copied: "Kopieret",
     form: {
       labels: { name: "Navn", email: "E-mail", message: "Besked" },
       messageHint: "Højst 1000 tegn.",
@@ -297,8 +293,6 @@ export const content = {
     contactTitle: "Маєте проєкт на думці?",
     contactTitleAccent: "Поговорімо.",
     contactText: "Розкажіть, що ви створюєте і де потрібна допомога з дизайном.",
-    copyEmail: "Копіювати",
-    copied: "Скопійовано",
     form: {
       labels: { name: "Ім’я", email: "Пошта", message: "Повідомлення" },
       messageHint: "До 1000 символів.",

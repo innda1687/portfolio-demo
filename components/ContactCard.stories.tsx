@@ -20,20 +20,16 @@ const description = `
 | \`label\` | маленька мітка | обовʼязковий |
 | \`title\`, \`titleAccent\` | дві частини заголовка | обовʼязкові |
 | \`text\` | пояснення | обовʼязковий |
-| \`email\` | пошта, відкривається поштовою програмою й копіюється кнопкою | обовʼязковий |
-| \`linkedinHref\` | профіль LinkedIn, нова вкладка | обовʼязковий |
-| \`copyLabel\`, \`copiedLabel\` | текст кнопки копіювання до і після | обовʼязкові |
 | \`titleId\` | id заголовка для секції | немає |
 | \`children\` | головна дія, наприклад кнопка форми заявки | немає |
 
 ### Варіанти і стани
 
-Два варіанти: лише контакти або з головною кнопкою над ними. Hover: пошта підкреслюється, кнопки змінюють фон. Focus: контур при переході клавішею Tab.
-Після копіювання кнопка на дві секунди показує \`copiedLabel\`, скрінрідер це озвучує.
+Два варіанти: лише текст або з головною кнопкою. Сама картка не інтерактивна: hover і focus дає кнопка, яку передано в \`children\`.
 
 ### Токени
 
-\`surface-contact\`, темні значення \`ink\`, \`ink-muted\`, \`line\`, \`accent-text\`, а також \`text-display\`, \`text-display-sm\`, \`text-title\`, \`text-lead\`, \`text-label\`, \`rounded-card\`, відступи 4, 6 і 8.
+\`surface-contact\`, темні значення \`ink\`, \`ink-muted\`, \`accent-text\`, а також \`text-display\`, \`text-display-sm\`, \`text-lead\`, \`text-label\`, \`rounded-card\`, відступи 4, 6 і 8.
 
 ### Коли використовувати
 
@@ -45,7 +41,7 @@ const description = `
 \`\`\`tsx
 import { ContactCard } from "@/components/ContactCard";
 
-<ContactCard label="…" title="…" titleAccent="…" text="…" email="name@example.com" linkedinHref="https://…" copyLabel="…" copiedLabel="…" />
+<ContactCard label="…" title="…" titleAccent="…" text="…" />
 \`\`\`
 `;
 
@@ -59,10 +55,6 @@ const meta = {
     title: { control: "text" },
     titleAccent: { control: "text" },
     text: { control: "text" },
-    email: { control: "text" },
-    linkedinHref: { control: "text" },
-    copyLabel: { control: "text" },
-    copiedLabel: { control: "text" },
     children: { control: "radio", options: ["Без кнопки", "З кнопкою"], mapping: { "Без кнопки": undefined, "З кнопкою": sampleAction } },
   },
   args: {
@@ -70,10 +62,6 @@ const meta = {
     title: "Маєте проєкт на думці?",
     titleAccent: "Поговорімо.",
     text: "Розкажіть про продукт, презентацію чи кампанію.",
-    email: "name@example.com",
-    linkedinHref: "https://www.linkedin.com/",
-    copyLabel: "Копіювати",
-    copiedLabel: "Скопійовано",
     children: "З кнопкою",
   },
 } satisfies Meta<typeof ContactCard>;

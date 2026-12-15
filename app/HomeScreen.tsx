@@ -268,10 +268,6 @@ export function HomeScreen() {
               title={t.contactTitle}
               titleAccent={t.contactTitleAccent}
               text={t.contactText}
-              email={EMAIL}
-              linkedinHref={LINKEDIN}
-              copyLabel={t.copyEmail}
-              copiedLabel={t.copied}
             >
               <BottomSheet
                 triggerLabel={t.form.bookCall}
