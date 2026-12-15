@@ -94,6 +94,7 @@ export function HomeScreen() {
         name="Diana Luppu"
         items={navItems}
         menuLabel={t.menu}
+        compactControls={headerControls(null)}
         controls={headerControls(
           <Button href={`mailto:${EMAIL}`} arrow>
             {t.emailMe}
@@ -110,9 +111,11 @@ export function HomeScreen() {
             <Navigation
               items={navItems}
               menuLabel={t.menu}
+              compactControls={headerControls(null)}
             />
           </div>
-          <div className="order-3 flex w-full items-center gap-3 md:order-2 md:ml-auto md:w-auto lg:order-3 lg:ml-0 lg:gap-6">
+          {/* На телефоні мови й тема лежать у відкритому меню. */}
+          <div className="order-3 hidden items-center gap-3 md:order-2 md:ml-auto md:flex lg:order-3 lg:ml-0 lg:gap-6">
             {headerControls(
               /* На телефоні кнопка з такою самою дією вже є в головному блоці. */
               <div className="hidden md:block">

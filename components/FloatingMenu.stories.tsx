@@ -27,10 +27,11 @@ const description = `
 | \`items\` | пункти меню, як у \`Navigation\` | обовʼязковий |
 | \`menuLabel\` | назва кнопки меню на вузькому екрані | обовʼязковий |
 | \`controls\` | те саме, що праворуч у шапці: мови, тема, кнопка; на телефоні сховане | обовʼязковий |
+| \`compactControls\` | мови й тема, які на телефоні лежать у відкритому меню | немає |
 
 ### Варіанти і стани
 
-Показана й схована. Вигляд як у шапки сторінки: імʼя, пункти, перемикачі й кнопка; на телефоні лише імʼя та кнопка меню. Hover і focus мають пункти та кнопки.
+Показана й схована. Вигляд як у шапки сторінки: імʼя, пункти, перемикачі й кнопка; на телефоні лише імʼя та кнопка меню зі сірою межею, а мови й тема лежать усередині відкритого меню. Hover і focus мають пункти та кнопки.
 
 ### Токени
 
@@ -63,6 +64,7 @@ const meta = {
     menuLabel: { control: "text" },
     items: { control: "object" },
     controls: { control: false },
+    compactControls: { control: false },
   },
   args: {
     visible: true,
@@ -70,6 +72,12 @@ const meta = {
     items: navigationItems,
     menuLabel: "Menu",
     controls: sampleControls,
+    compactControls: (
+      <>
+        <LanguageSwitcher value="en" />
+        <ThemeToggle />
+      </>
+    ),
   },
 } satisfies Meta<typeof FloatingMenu>;
 

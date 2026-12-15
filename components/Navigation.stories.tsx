@@ -1,5 +1,14 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Navigation } from "./Navigation";
+import { ThemeToggle } from "./ThemeToggle";
+
+const sampleControls = (
+  <>
+    <LanguageSwitcher value="en" />
+    <ThemeToggle />
+  </>
+);
 
 const description = `
 Меню сайту з розділами першого екрана: Work, Reviews, About, Contact. На вузькому екрані згортається в кнопку.
@@ -11,24 +20,26 @@ const description = `
 | \`items\` | список \`{ label, href }\`; зовнішні адреси відкриваються в новій вкладці | Work, Reviews, About, Contact |
 | \`activeHref\` | \`href\` активного пункту | немає |
 | \`menuLabel\` | назва кнопки на вузькому екрані | \`Menu\` |
+| \`compactControls\` | перемикачі (мови, тема): на телефоні лежать у відкритому меню під пунктами, від ширини \`md\` їх тут немає | немає |
 
 ### Варіанти і стани
 
 Варіанти залежать від ширини екрана:
 
 - **Широкий** — пункти в один рядок.
-- **Вузький** — кнопка з меню. Відкрите меню лежить поверх сторінки й не зсуває її. Закривається клавішею Escape, вибором пункту, натисканням поза меню або коли фокус пішов далі.
+- **Планшет** — кнопка з меню зі сірою межею; відкрите меню лежить поверх сторінки й не зсуває її.
+- **Телефон** — кнопка з меню зі сірою межею; відкрите меню займає весь екран, сторінка під ним не прокручується. Пункти великим текстом, а внизу, за лінією, перемикачі мови й теми. Закривається клавішею Escape, вибором пункту, натисканням поза меню або коли фокус пішов далі.
 
 Стани пункту:
 
 - **Default** — текст \`ink-muted\`.
-- **Hover** — текст \`ink\`, фон \`surface-muted\`.
+- **Hover** — текст \`ink\`, шавлієва заливка \`surface-sage\` навколо пункту.
 - **Focus** — контур \`ink\` навколо пункту при переході клавішею Tab.
 - **Active** — текст \`ink\` з підкресленням, для читачів екрана позначений \`aria-current\`.
 
 ### Токени
 
-\`ink\`, \`ink-muted\`, \`line\`, \`surface\`, \`surface-muted\`, \`text-lead\`, \`text-button\`, \`rounded-control\`, \`rounded-card\`, відступи 2 і 3.
+\`ink\`, \`ink-muted\`, \`line\`, \`neutral-line\`, \`surface\`, \`surface-muted\`, \`surface-sage\`, \`text-lead\`, \`text-button\`, \`rounded-control\`, \`rounded-card\`, відступи 2 і 3.
 
 ### Коли використовувати
 
@@ -60,7 +71,7 @@ const meta = {
     },
   },
   /* Значення — назва пункту зі списку: mapping перетворює її на href. */
-  args: { activeHref: "Work" },
+  args: { activeHref: "Work", compactControls: sampleControls },
   /* Меню праворуч, під ним текст: видно, що відкрите меню лягає поверх нього. */
   decorators: [
     (Story) => (
