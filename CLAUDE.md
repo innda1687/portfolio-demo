@@ -50,7 +50,7 @@
 - `Footer` — підвал: великий напис, гасло, посилання на профілі.
 - `FloatingMenu` — плаваюча капсула з меню, коли шапка прокручена; блоки з пунктів меню мають `scroll-mt-section`.
 
-Головний екран: `app/HomeScreen.tsx`, тексти трьома мовами в `app/content.ts`.
+Головний екран: `app/HomeScreen.tsx` (лише вміст сторінки), шапка й підвал у `app/layout.tsx` через `app/SiteHeader.tsx` і `app/SiteFooter.tsx`, мова в `app/LanguageProvider.tsx`, тексти трьома мовами в `app/content.ts`.
 
 ## Форма заявки
 
@@ -63,9 +63,10 @@
 
 ## Правила
 
-Заповнимо далі.
+- Шапка і футер — лише в `app/layout.tsx`, сторінки їх не повторюють.
 
 ## Посилання
 
 - План сайту: [docs/plan-saytu-portfolio.md](docs/plan-saytu-portfolio.md)
+- Спільне для всіх сторінок (шапка, підвал, обгортка): [docs/layout.md](docs/layout.md)
 - Storybook на сайті: `/storybook` (збирається разом із сайтом командою `npm run build`; `public/storybook` не редагуй).
