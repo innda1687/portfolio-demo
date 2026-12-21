@@ -5,6 +5,9 @@ import { useLanguage } from "@/app/LanguageProvider";
 import { BEHANCE, EMAIL, LINKEDIN } from "@/app/content";
 import { Button } from "@/components/Button";
 
+/* Файл лежить у public/. */
+const RESUME = "/CV_Digital_Brand_UXUI_Designer_Diana_Luppu.pdf";
+
 /** Канали зв’язку: пошта текстом, кнопка копіювання, профілі. Від lg у рядок, нижче одне під одним. */
 export function ContactChannels() {
   const { t } = useLanguage();
@@ -23,7 +26,7 @@ export function ContactChannels() {
     <section
       id="contact-channels"
       aria-label={t.contactPage.channelsLabel}
-      className="flex scroll-mt-section flex-col gap-6 rounded-card bg-surface p-6 md:p-8 lg:flex-row lg:items-center lg:gap-8"
+      className="flex scroll-mt-section flex-col gap-6 rounded-card bg-surface p-6 md:p-8 lg:flex-row lg:flex-wrap lg:items-center lg:gap-4"
     >
       <a href={`mailto:${EMAIL}`} className="text-title text-ink underline">
         {EMAIL}
@@ -33,7 +36,10 @@ export function ContactChannels() {
           {t.contactPage.copyEmail}
         </Button>
       </div>
-      <div className="flex flex-col gap-4 md:flex-row lg:ml-auto">
+      <div className="flex flex-col gap-4 md:flex-row md:flex-wrap lg:ml-auto lg:flex-nowrap">
+        <Button href={RESUME} target="_blank" variant="link" arrow>
+          {t.contactPage.resume}
+        </Button>
         <Button href={LINKEDIN} target="_blank" variant="link" arrow>
           LinkedIn
         </Button>
