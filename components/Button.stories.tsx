@@ -16,6 +16,7 @@ const description = `
 | \`disabledReason\` | пояснення під вимкненою кнопкою | немає |
 | \`href\` | з ним кнопка стає посиланням | немає |
 | \`target\` | \`_blank\`, \`_self\` | немає |
+| \`fullWidth\` | кнопка на всю ширину контейнера | \`false\` |
 | \`type\` | \`button\`, \`submit\`, \`reset\` | \`button\` |
 | \`onClick\` | дія при натисканні | немає |
 
@@ -42,6 +43,7 @@ const description = `
 - **Так:** дія або помітний перехід. У блоці — одна заповнена (primary або dark), решта secondary.
 - **Ні:** посилання всередині тексту, пункти меню, перемикач мов, чипи.
 - Вимикаючи кнопку, завжди пишіть \`disabledReason\`.
+- \`fullWidth\` — для вузьких екранів, коли кнопка стоїть окремим рядком. Ширину задає контейнер.
 
 ### Як брати в код
 
@@ -60,13 +62,14 @@ const meta = {
   tags: ["autodocs"],
   parameters: {
     docs: { description: { component: description } },
-    controls: { include: ["children", "variant", "size", "arrow", "disabled", "disabledReason"] },
+    controls: { include: ["children", "variant", "size", "arrow", "fullWidth", "disabled", "disabledReason"] },
   },
   argTypes: {
     children: { control: "text" },
     variant: { control: "select", options: ["primary", "secondary", "dark", "link"] },
     size: { control: "select", options: ["md", "lg"] },
     arrow: { control: "boolean" },
+    fullWidth: { control: "boolean" },
     disabled: { control: "boolean" },
     disabledReason: { control: "text" },
   },
@@ -75,6 +78,7 @@ const meta = {
     variant: "primary",
     size: "md",
     arrow: true,
+    fullWidth: false,
     disabled: false,
     disabledReason: "Кнопка тимчасово недоступна",
   },

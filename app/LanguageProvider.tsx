@@ -22,8 +22,9 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = htmlLang[language];
-    document.title = pathname === "/about" ? t.about.docTitle : t.docTitle;
-  }, [language, pathname, t.docTitle, t.about.docTitle]);
+    document.title =
+      pathname === "/about" ? t.about.docTitle : pathname === "/contact" ? t.contactPage.docTitle : t.docTitle;
+  }, [language, pathname, t.docTitle, t.about.docTitle, t.contactPage.docTitle]);
 
   return <LanguageContext.Provider value={{ language, setLanguage, t }}>{children}</LanguageContext.Provider>;
 }

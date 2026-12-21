@@ -88,6 +88,17 @@ export const industries = "IT outsourcing / SaaS / Fintech / Edtech / E-commerce
 export const content = {
   en: {
     docTitle: "Diana Luppu — UX/UI & Brand Designer",
+    /* Сторінка /contact. */
+    contactPage: {
+      docTitle: "Contact — Diana Luppu",
+      title: "Contact",
+      subtitle: "Tell me about your project or just write. I reply within one working day.",
+      channelsLabel: "Ways to reach me",
+      copyEmail: "Copy email",
+      copied: "Email copied",
+      copyFailed: "Could not copy. Select the email above instead.",
+      formTitle: "Or write here",
+    },
     /* Сторінка /about: що додано до текстів головної. */
     about: {
       docTitle: "About — Diana Luppu",
@@ -184,6 +195,16 @@ export const content = {
   },
   dk: {
     docTitle: "Diana Luppu — UX/UI- og brand-designer",
+    contactPage: {
+      docTitle: "Kontakt — Diana Luppu",
+      title: "Kontakt",
+      subtitle: "Fortæl om dit projekt eller skriv bare. Jeg svarer inden for én arbejdsdag.",
+      channelsLabel: "Sådan når du mig",
+      copyEmail: "Kopiér e-mail",
+      copied: "E-mail kopieret",
+      copyFailed: "Kunne ikke kopiere. Markér e-mailen ovenfor i stedet.",
+      formTitle: "Eller skriv her",
+    },
     about: {
       docTitle: "Om mig — Diana Luppu",
       introLabel: "Om mig",
@@ -278,6 +299,16 @@ export const content = {
   },
   ua: {
     docTitle: "Діана Луппу — UX/UI- та бренд-дизайнерка",
+    contactPage: {
+      docTitle: "Контакти — Діана Луппу",
+      title: "Контакти",
+      subtitle: "Розкажіть про проєкт або просто напишіть. Відповідаю протягом одного робочого дня.",
+      channelsLabel: "Як зі мною зв’язатися",
+      copyEmail: "Скопіювати пошту",
+      copied: "Пошту скопійовано",
+      copyFailed: "Не вдалося скопіювати. Виділіть пошту вище.",
+      formTitle: "Або напишіть тут",
+    },
     about: {
       docTitle: "Про мене — Діана Луппу",
       introLabel: "Про мене",

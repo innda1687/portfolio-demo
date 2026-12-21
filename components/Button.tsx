@@ -38,6 +38,8 @@ export type ButtonProps = {
   href?: string;
   /** Для посилань: `_blank` відкриває в новій вкладці. */
   target?: "_blank" | "_self";
+  /** На всю ширину контейнера. У вузькому контейнері кнопка не стискається до тексту. */
+  fullWidth?: boolean;
   /** Тип кнопки у формі. */
   type?: "button" | "submit" | "reset";
   /** Дія при натисканні. Для вимкненої кнопки не викликається. */
@@ -54,12 +56,13 @@ export function Button({
   disabledReason,
   href,
   target,
+  fullWidth = false,
   type = "button",
   onClick,
 }: ButtonProps) {
   const reasonId = useId();
   const showReason = disabled && Boolean(disabledReason);
-  const className = `${base} ${sizes[size]} ${disabled ? disabledStyle : variants[variant]}`;
+  const className = `${base} ${sizes[size]} ${disabled ? disabledStyle : variants[variant]}${fullWidth ? " w-full" : ""}`;
 
   const content = (
     <>
@@ -80,7 +83,7 @@ export function Button({
 
   /* Обгортка є завжди: інакше при вимкненні кнопка створюється заново й губить фокус. */
   return (
-    <span className="inline-flex flex-col items-start gap-2">
+    <span className={fullWidth ? "flex w-full flex-col items-start gap-2" : "inline-flex flex-col items-start gap-2"}>
       {href && !disabled ? (
         <Link
           href={href}
