@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Language } from "@/components/LanguageSwitcher";
 import { content, htmlLang } from "./content";
@@ -17,11 +18,12 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>("en");
   const t = content[language];
+  const pathname = usePathname();
 
   useEffect(() => {
     document.documentElement.lang = htmlLang[language];
-    document.title = t.docTitle;
-  }, [language, t.docTitle]);
+    document.title = pathname === "/about" ? t.about.docTitle : t.docTitle;
+  }, [language, pathname, t.docTitle, t.about.docTitle]);
 
   return <LanguageContext.Provider value={{ language, setLanguage, t }}>{children}</LanguageContext.Provider>;
 }

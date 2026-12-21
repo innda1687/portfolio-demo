@@ -88,6 +88,16 @@ export const industries = "IT outsourcing / SaaS / Fintech / Edtech / E-commerce
 export const content = {
   en: {
     docTitle: "Diana Luppu — UX/UI & Brand Designer",
+    /* Сторінка /about: що додано до текстів головної. */
+    about: {
+      docTitle: "About — Diana Luppu",
+      introLabel: "About me",
+      experienceLabel: "Experience",
+      experienceTitle: "Where I’ve worked",
+      contactLabel: "Contact",
+      globalTeamsText:
+        "Turned business requirements into UX flows, wireframes, high-fidelity mockups and interactive prototypes. Worked with Product, Development and QA from concept to implementation, including aligning requirements and checking solutions before release. Collaborated with CRM, Affiliate and Performance teams on banners, landing pages and promo visuals. Iterated on stakeholder feedback, user insights and metrics. Used AI tools for ideas and lifestyle imagery adapted to different markets. Ran several projects at once on tight deadlines.",
+    },
     nav: ["Work", "Reviews", "About", "Contact"],
     menu: "Menu",
     langLabel: "Language",
@@ -174,6 +184,15 @@ export const content = {
   },
   dk: {
     docTitle: "Diana Luppu — UX/UI- og brand-designer",
+    about: {
+      docTitle: "Om mig — Diana Luppu",
+      introLabel: "Om mig",
+      experienceLabel: "Erfaring",
+      experienceTitle: "Hvor jeg har arbejdet",
+      contactLabel: "Kontakt",
+      globalTeamsText:
+        "Omsatte forretningskrav til UX-flows, wireframes, high-fidelity-designs og interaktive prototyper. Arbejdede sammen med produkt-, udviklings- og QA-teams fra koncept til implementering, herunder afstemning af krav og kontrol af løsninger før release. Samarbejdede med CRM-, Affiliate- og Performance-teams om bannere, landingssider og promovisuelle materialer. Itererede på feedback fra interessenter, brugerindsigter og metrikker. Brugte AI-værktøjer til idéer og lifestyle-billeder tilpasset forskellige markeder. Styrede flere projekter samtidig under stramme deadlines.",
+    },
     nav: ["Arbejde", "Anbefalinger", "Om mig", "Kontakt"],
     menu: "Menu",
     langLabel: "Sprog",
@@ -259,6 +278,15 @@ export const content = {
   },
   ua: {
     docTitle: "Діана Луппу — UX/UI- та бренд-дизайнерка",
+    about: {
+      docTitle: "Про мене — Діана Луппу",
+      introLabel: "Про мене",
+      experienceLabel: "Досвід",
+      experienceTitle: "Де я працювала",
+      contactLabel: "Контакти",
+      globalTeamsText:
+        "Перетворювала бізнес-вимоги на UX-флоу, вайрфрейми, hi-fi макети та інтерактивні прототипи. Працювала з командами Product, розробки та QA від концепції до реалізації, зокрема погоджувала вимоги й перевіряла рішення перед релізом. Співпрацювала з CRM-, Affiliate- та Performance-командами над банерами, лендингами й промовізуалами. Вносила правки за відгуками стейкхолдерів, інсайтами користувачів і метриками. Використовувала AI-інструменти для ідей і lifestyle-зображень з адаптацією під різні ринки. Вела кілька проєктів одночасно в стислі терміни.",
+    },
     nav: ["Роботи", "Відгуки", "Про мене", "Контакти"],
     menu: "Меню",
     langLabel: "Мова",
