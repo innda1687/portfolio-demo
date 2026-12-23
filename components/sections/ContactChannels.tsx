@@ -5,12 +5,16 @@ import { useLanguage } from "@/app/LanguageProvider";
 import { BEHANCE, EMAIL, LINKEDIN } from "@/app/content";
 import { Button } from "@/components/Button";
 
-/* Файл лежить у public/. */
-const RESUME = "/CV_Digital_Brand_UXUI_Designer_Diana_Luppu.pdf";
+/* Файли лежать у public/. Українського резюме немає, тому для UA віддаємо англійське. */
+const RESUME = {
+  en: "/EN_CV_Digital_Brand_UXUI_Designer_Diana_Luppu.pdf",
+  dk: "/DA_CV_Digital_Brand_UXUI_Designer_Diana_Luppu.pdf",
+  ua: "/EN_CV_Digital_Brand_UXUI_Designer_Diana_Luppu.pdf",
+};
 
 /** Канали зв’язку: пошта текстом, кнопка копіювання, профілі. Від lg у рядок, нижче одне під одним. */
 export function ContactChannels() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [copy, setCopy] = useState<"idle" | "done" | "failed">("idle");
 
   const copyEmail = async () => {
@@ -37,7 +41,7 @@ export function ContactChannels() {
         </Button>
       </div>
       <div className="flex flex-col gap-4 md:flex-row md:flex-wrap lg:ml-auto lg:flex-nowrap">
-        <Button href={RESUME} target="_blank" variant="link" arrow>
+        <Button href={RESUME[language]} target="_blank" variant="link" arrow>
           {t.contactPage.resume}
         </Button>
         <Button href={LINKEDIN} target="_blank" variant="link" arrow>
