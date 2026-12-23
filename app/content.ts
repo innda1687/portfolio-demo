@@ -91,6 +91,8 @@ export const content = {
     /* Сторінка /contact. */
     contactPage: {
       docTitle: "Contact — Diana Luppu",
+      introLabel: "Get in touch",
+      formLabel: "Project request",
       title: "Contact",
       subtitle: "Tell me about your project or just write. I reply within one working day.",
       channelsLabel: "Ways to reach me",
@@ -198,6 +200,8 @@ export const content = {
     docTitle: "Diana Luppu — UX/UI- og brand-designer",
     contactPage: {
       docTitle: "Kontakt — Diana Luppu",
+      introLabel: "Kom i kontakt",
+      formLabel: "Projektforespørgsel",
       title: "Kontakt",
       subtitle: "Fortæl om dit projekt eller skriv bare. Jeg svarer inden for én arbejdsdag.",
       channelsLabel: "Sådan når du mig",
@@ -303,6 +307,8 @@ export const content = {
     docTitle: "Діана Луппу — UX/UI- та бренд-дизайнерка",
     contactPage: {
       docTitle: "Контакти — Діана Луппу",
+      introLabel: "Зв’язок",
+      formLabel: "Заявка на проєкт",
       title: "Контакти",
       subtitle: "Розкажіть про проєкт або просто напишіть. Відповідаю протягом одного робочого дня.",
       channelsLabel: "Як зі мною зв’язатися",
