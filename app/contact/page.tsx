@@ -11,14 +11,15 @@ export const metadata: Metadata = {
 /* Шапка, футер і мова беруться з app/layout.tsx; тут лише секції сторінки. */
 export default function ContactPage() {
   return (
-    <main className="flex flex-col gap-4">
-      {/* Заголовок і канали на одній темній картці; data-theme робить токени темними в обох темах сайту.
-          У темній темі фон картки такий самий, як у меню. */}
+    /* -mt-4 гасить відступ під шапкою (mb-4), а pt-section-sm дає 64 px, як на сторінці «Про мене». */
+    <main className="-mt-4 flex flex-col gap-4 pt-section-sm">
+      <ContactIntro />
+      {/* Канали на темній картці; data-theme робить токени темними в обох темах сайту.
+          У темній темі фон картки такий самий, як у меню. mt-4 разом із gap-4 дає 32 px від заголовка. */}
       <div
         data-theme="dark"
-        className="flex flex-col gap-8 rounded-card bg-surface-contact p-6 font-sans site-dark:bg-surface md:p-8"
+        className="mt-4 flex flex-col rounded-card bg-surface-contact p-6 font-sans site-dark:bg-surface md:p-8"
       >
-        <ContactIntro />
         <ContactChannels />
       </div>
       <ContactForm />
