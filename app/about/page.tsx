@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 /* Шапка, футер і мова беруться з app/layout.tsx; тут лише секції сторінки. */
 export default function AboutPage() {
   return (
-    <main className="flex flex-col gap-section-sm">
+    /* -mt-4 гасить відступ під шапкою (mb-4), а pt-section-sm дає той самий відступ, що між блоками. */
+    <main className="-mt-4 flex flex-col gap-section-sm pt-section-sm">
       <AboutIntro />
       <AboutExperience />
       <AboutContact />
