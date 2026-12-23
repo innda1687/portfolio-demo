@@ -22,8 +22,16 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = htmlLang[language];
-    document.title =
+    const title =
       pathname === "/about" ? t.about.docTitle : pathname === "/contact" ? t.contactPage.docTitle : t.docTitle;
+    const apply = () => {
+      if (document.title !== title) document.title = title;
+    };
+    apply();
+    /* Після переходу між сторінками Next ставить англійську назву з metadata: повертаємо переклад. */
+    const observer = new MutationObserver(apply);
+    observer.observe(document.head, { childList: true, subtree: true, characterData: true });
+    return () => observer.disconnect();
   }, [language, pathname, t.docTitle, t.about.docTitle, t.contactPage.docTitle]);
 
   return <LanguageContext.Provider value={{ language, setLanguage, t }}>{children}</LanguageContext.Provider>;

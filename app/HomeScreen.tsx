@@ -180,6 +180,11 @@ export function HomeScreen() {
             <CareerList jobs={career.map((job, index) => ({ ...job, ...t.jobs[index] }))} />
           </div>
         </div>
+        <div className="mt-8">
+          <Button href="/about" variant="secondary" arrow>
+            {t.aboutMore}
+          </Button>
+        </div>
       </section>
 
       <section
@@ -216,6 +221,11 @@ export function HomeScreen() {
             <RequestForm t={t.form} note={availability} />
           </BottomSheet>
         </ContactCard>
+        <div className="mt-4">
+          <Button href="/contact" variant="secondary" arrow>
+            {t.contactMore}
+          </Button>
+        </div>
       </section>
     </main>
   );

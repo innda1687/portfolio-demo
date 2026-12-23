@@ -10,7 +10,8 @@ import { EMAIL } from "./content";
 import { useLanguage } from "./LanguageProvider";
 
 /* Пункти меню ведуть до блоків головної; початкова коса риска дозволяє працювати й зі сторінок, окремих від головної. */
-const navTargets = ["/#work", "/#reviews", "/#about", "/#contact"];
+/* Work і Reviews — секції головної, About і Contact — окремі сторінки. */
+const navTargets = ["/#work", "/#reviews", "/about", "/contact"];
 
 /** Шапка сайту й плаваюче меню. Стоять у app/layout.tsx, сторінки їх не повторюють. */
 export function SiteHeader() {

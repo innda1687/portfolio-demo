@@ -168,6 +168,8 @@ export const content = {
     },
     tagline: ["Clear ideas.", "Considered design."],
     storyLabel: "The story so far",
+    aboutMore: "More about me",
+    contactMore: "All contact options",
     story:
       "I’m a Designer with more than seven years of experience in brand identity, digital product design, graphic design and visual communication. With experience from Danish IT companies and international projects, I work both strategically and hands-on from research and concept development to final visual identities, websites, prototypes and graphic materials. I communicate fluently in English and work confidently in international and cross-functional teams.",
     jobs: [
@@ -275,6 +277,8 @@ export const content = {
     },
     tagline: ["Klare idéer.", "Gennemtænkt design."],
     storyLabel: "Historien indtil nu",
+    aboutMore: "Mere om mig",
+    contactMore: "Alle kontaktmuligheder",
     story:
       "Jeg er designer med mere end syv års erfaring inden for brandidentitet, digitalt produktdesign, grafisk design og visuel kommunikation. Med erfaring fra danske it-virksomheder og internationale projekter arbejder jeg både strategisk og praktisk, fra research og konceptudvikling til færdige visuelle identiteter, hjemmesider, prototyper og grafiske materialer. Jeg kommunikerer flydende på engelsk og arbejder trygt i internationale og tværfaglige teams.",
     jobs: [
@@ -383,6 +387,8 @@ export const content = {
     },
     tagline: ["Чіткі ідеї.", "Продуманий дизайн."],
     storyLabel: "Моя історія",
+    aboutMore: "Більше про мене",
+    contactMore: "Усі способи зв’язку",
     story:
       "Я дизайнерка з понад сімома роками досвіду в айдентиці, дизайні цифрових продуктів, графічному дизайні та візуальних комунікаціях. Маю досвід роботи в данських IT-компаніях і на міжнародних проєктах, працюю і стратегічно, і руками: від досліджень та концепції до готових айдентик, сайтів, прототипів і графічних матеріалів. Вільно спілкуюся англійською й впевнено працюю в міжнародних кросфункціональних командах.",
     jobs: [
