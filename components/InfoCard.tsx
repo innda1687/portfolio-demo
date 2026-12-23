@@ -12,6 +12,8 @@ export type InfoCardProps = {
   label: string;
   /** Зелена крапка біля мітки: стан «доступна зараз». */
   status?: boolean;
+  /** Мітка сливового кольору (`link`) замість звичайного. Не діє разом із `status`. */
+  accentLabel?: boolean;
   /** Великий заголовок. */
   title: ReactNode;
   /** Пояснення. */
@@ -21,12 +23,20 @@ export type InfoCardProps = {
 };
 
 /** Кольорова інформаційна картка: мітка, великий заголовок, пояснення. */
-export function InfoCard({ tone = "sage", label, status = false, title, text, children }: InfoCardProps) {
+export function InfoCard({
+  tone = "sage",
+  label,
+  status = false,
+  accentLabel = false,
+  title,
+  text,
+  children,
+}: InfoCardProps) {
   return (
     <div className={`flex h-full flex-col items-start gap-4 rounded-card p-8 font-sans ${tones[tone]}`}>
       <p
         className={`inline-flex items-center gap-2 py-2 font-mono text-label leading-4 uppercase ${
-          status ? "rounded-control bg-status px-3 text-success" : "text-ink"
+          status ? "rounded-control bg-status px-3 text-success" : accentLabel ? "text-link" : "text-ink"
         }`}
       >
         {status && (

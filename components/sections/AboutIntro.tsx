@@ -24,7 +24,7 @@ export function AboutIntro() {
           <p className="text-lead text-ink-muted">{t.story}</p>
           <p className="mt-auto font-mono text-label uppercase text-link">{industries}</p>
         </div>
-        <InfoCard tone="sand" label={t.expLabel} title={t.expNum} text={t.expText}>
+        <InfoCard tone="sand" accentLabel label={t.expLabel} title={t.expNum} text={t.expText}>
           <Button href={BEHANCE} target="_blank" variant="link" arrow>
             Behance
           </Button>

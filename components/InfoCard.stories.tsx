@@ -11,6 +11,7 @@ const description = `
 | \`tone\` | \`sage\`, \`sand\` | \`sage\` |
 | \`label\` | маленька мітка | обовʼязковий |
 | \`status\` | зелена крапка біля мітки | \`false\` |
+| \`accentLabel\` | мітка сливового кольору \`link\`; не діє разом із \`status\` | \`false\` |
 | \`title\` | великий заголовок | обовʼязковий |
 | \`text\` | пояснення | обовʼязковий |
 | \`children\` | кнопки внизу картки | немає |
@@ -21,7 +22,7 @@ const description = `
 
 ### Токени
 
-\`surface-sage\`, \`surface-sand\`, \`status\`, \`animate-status-pulse\`, \`ink\`, \`ink-muted\`, \`success\`, \`success-dot\`, \`text-heading\`, \`text-body\`, \`text-label\`, \`rounded-card\`, \`rounded-control\`, відступи 2, 3, 4 і 8.
+\`surface-sage\`, \`surface-sand\`, \`status\`, \`animate-status-pulse\`, \`ink\`, \`ink-muted\`, \`link\`, \`success\`, \`success-dot\`, \`text-heading\`, \`text-body\`, \`text-label\`, \`rounded-card\`, \`rounded-control\`, відступи 2, 3, 4 і 8.
 
 ### Коли використовувати
 
@@ -41,12 +42,13 @@ const meta = {
   tags: ["autodocs"],
   parameters: {
     docs: { description: { component: description } },
-    controls: { include: ["tone", "label", "status", "title", "text"] },
+    controls: { include: ["tone", "label", "status", "accentLabel", "title", "text"] },
   },
   argTypes: {
     tone: { control: "select", options: ["sage", "sand"] },
     label: { control: "text" },
     status: { control: "boolean" },
+    accentLabel: { control: "boolean" },
     title: { control: "text" },
     text: { control: "text" },
   },
@@ -54,6 +56,7 @@ const meta = {
     tone: "sage",
     label: "Available now",
     status: true,
+    accentLabel: false,
     title: "Open to new projects",
     text: "Freelance projects or full-time, remote.",
   },
