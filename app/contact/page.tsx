@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 /* Шапка, футер і мова беруться з app/layout.tsx; тут лише секції сторінки. */
 export default function ContactPage() {
   return (
-    <main className="flex flex-col gap-section-sm">
+    <main className="flex flex-col gap-4">
       {/* Заголовок і канали на одній темній картці; data-theme робить токени темними в обох темах сайту. */}
       <div data-theme="dark" className="flex flex-col gap-8 rounded-card bg-surface-contact p-6 font-sans md:p-8">
         <ContactIntro />
