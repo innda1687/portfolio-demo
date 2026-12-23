@@ -33,10 +33,16 @@ export function ContactChannels() {
       className="flex scroll-mt-section flex-col gap-6 lg:flex-row lg:flex-wrap lg:items-center lg:gap-4"
     >
       <p className="text-title text-ink">{EMAIL}</p>
-      <div className="lg:flex-none">
-        <Button variant="primary" fullWidth onClick={copyEmail}>
-          {t.contactPage.copyEmail}
-        </Button>
+      <div className="flex flex-wrap items-center gap-4">
+        <div className="w-full lg:w-auto">
+          <Button variant="primary" fullWidth onClick={copyEmail}>
+            {t.contactPage.copyEmail}
+          </Button>
+        </div>
+        {/* Контейнер є завжди: інакше скрінрідер не прочитає повідомлення. Справа від кнопки; на вузькому екрані під нею. */}
+        <p role="status" className="text-caption text-ink-muted empty:hidden">
+          {copy === "done" ? t.contactPage.copied : copy === "failed" ? t.contactPage.copyFailed : null}
+        </p>
       </div>
       <div className="flex flex-col gap-4 md:flex-row md:flex-wrap lg:ml-auto lg:flex-nowrap">
         <Button href={RESUME[language]} target="_blank" variant="link" arrow>
@@ -49,10 +55,6 @@ export function ContactChannels() {
           Behance
         </Button>
       </div>
-      {/* Контейнер є завжди: інакше скрінрідер не прочитає повідомлення. */}
-      <p role="status" className="text-caption text-ink-muted empty:hidden">
-        {copy === "done" ? t.contactPage.copied : copy === "failed" ? t.contactPage.copyFailed : null}
-      </p>
     </section>
   );
 }
