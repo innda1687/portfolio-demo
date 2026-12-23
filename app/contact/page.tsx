@@ -12,8 +12,11 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <main className="flex flex-col gap-section-sm">
-      <ContactIntro />
-      <ContactChannels />
+      {/* Заголовок і канали на одній темній картці; data-theme робить токени темними в обох темах сайту. */}
+      <div data-theme="dark" className="flex flex-col gap-8 rounded-card bg-surface-contact p-6 font-sans md:p-8">
+        <ContactIntro />
+        <ContactChannels />
+      </div>
       <ContactForm />
     </main>
   );

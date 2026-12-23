@@ -30,7 +30,7 @@ export function ContactChannels() {
     <section
       id="contact-channels"
       aria-label={t.contactPage.channelsLabel}
-      className="flex scroll-mt-section flex-col gap-6 rounded-card bg-surface p-6 md:p-8 lg:flex-row lg:flex-wrap lg:items-center lg:gap-4"
+      className="flex scroll-mt-section flex-col gap-6 lg:flex-row lg:flex-wrap lg:items-center lg:gap-4"
     >
       <a href={`mailto:${EMAIL}`} className="text-title text-ink underline">
         {EMAIL}
