@@ -15,6 +15,7 @@ const description = `
 | \`children\` | вміст праворуч, зазвичай форма | обовʼязковий |
 | \`intro\` | вміст ліворуч під заголовком | немає |
 | \`note\` | рядок поруч із кнопкою | немає |
+| \`id\` | \`id\` панелі, щоб відкрити її ще й іншою кнопкою | немає |
 
 ### Варіанти і стани
 
@@ -51,6 +52,7 @@ const meta = {
     closeLabel: { control: "text" },
     note: { control: "text" },
     intro: { control: "text" },
+    id: { control: "text" },
     children: { control: false },
   },
   args: {

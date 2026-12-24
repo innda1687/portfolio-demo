@@ -7,11 +7,11 @@ export type FooterProps = {
   tagline: string[];
   /** Рядок з авторськими правами. */
   copyright: string;
-  /** Посилання на профілі. */
+  /** Посилання на сторінки сайту й профілі. Зовнішні (https) відкриваються в новій вкладці. */
   links: { label: string; href: string }[];
 };
 
-/** Підвал сайту: великий напис, гасло, права й посилання на профілі. */
+/** Підвал сайту: великий напис, гасло, права й посилання. */
 export function Footer({ wordmark, tagline, copyright, links }: FooterProps) {
   return (
     <footer className="flex flex-col gap-6 pt-section-sm font-sans">
@@ -34,7 +34,13 @@ export function Footer({ wordmark, tagline, copyright, links }: FooterProps) {
         <p className="text-caption text-ink-muted">{copyright}</p>
         <div className="flex flex-wrap gap-2">
           {links.map((link) => (
-            <Button key={link.label} href={link.href} target="_blank" variant="link" arrow>
+            <Button
+              key={link.label}
+              href={link.href}
+              target={link.href.startsWith("https://") ? "_blank" : undefined}
+              variant="link"
+              arrow
+            >
               {link.label}
             </Button>
           ))}

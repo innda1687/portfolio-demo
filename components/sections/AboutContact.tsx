@@ -27,6 +27,9 @@ export function AboutContact() {
           <Button href={BEHANCE} target="_blank" variant="secondary" arrow>
             Behance
           </Button>
+          <Button href="/contact" variant="secondary" arrow>
+            {t.contactMore}
+          </Button>
         </div>
       </ContactCard>
     </section>

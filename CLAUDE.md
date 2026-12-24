@@ -47,7 +47,7 @@
 - `CareerList` — досвід роботи з роками.
 - `ContactCard` — темна картка контактів із заголовком і поясненням; головна кнопка (за потреби) передається як `children`.
 - `BottomSheet` — кнопка й панель знизу з формою заявки.
-- `Footer` — підвал: великий напис, гасло, посилання на профілі.
+- `Footer` — підвал: великий напис, гасло, посилання на сторінки й профілі.
 - `FloatingMenu` — плаваюча капсула з меню, коли шапка прокручена; блоки з пунктів меню мають `scroll-mt-section`.
 
 Головний екран: `app/HomeScreen.tsx` (лише вміст сторінки), шапка й підвал у `app/layout.tsx` через `app/SiteHeader.tsx` і `app/SiteFooter.tsx`, мова в `app/LanguageProvider.tsx`, тексти трьома мовами в `app/content.ts`.
@@ -69,4 +69,7 @@
 
 - План сайту: [docs/plan-saytu-portfolio.md](docs/plan-saytu-portfolio.md)
 - Спільне для всіх сторінок (шапка, підвал, обгортка): [docs/layout.md](docs/layout.md)
+- Головна `/`: [docs/homepage.md](docs/homepage.md)
+- Про мене `/about`: [docs/about.md](docs/about.md)
+- Контакти `/contact`: [docs/contact.md](docs/contact.md)
 - Storybook на сайті: `/storybook` (збирається разом із сайтом командою `npm run build`; `public/storybook` не редагуй).

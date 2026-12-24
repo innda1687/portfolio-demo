@@ -8,6 +8,8 @@ export type FloatingMenuProps = {
   name: string;
   /** Пункти меню. */
   items: NavigationItem[];
+  /** `href` поточної сторінки: цей пункт виділений. */
+  activeHref?: string;
   /** Назва кнопки меню на вузькому екрані. */
   menuLabel: string;
   /** Те, що стоїть праворуч у шапці: мови, тема, кнопка. На телефоні сховане. */
@@ -17,7 +19,7 @@ export type FloatingMenuProps = {
 };
 
 /** Меню, що плаває вгорі під час прокручування: така сама капсула, як шапка сторінки. */
-export function FloatingMenu({ visible, name, items, menuLabel, controls, compactControls }: FloatingMenuProps) {
+export function FloatingMenu({ visible, name, items, activeHref, menuLabel, controls, compactControls }: FloatingMenuProps) {
   return (
     /* invisible прибирає сховану капсулу і з клавіатури, і з читачів екрана. */
     <div
@@ -30,7 +32,7 @@ export function FloatingMenu({ visible, name, items, menuLabel, controls, compac
           {name}
         </a>
         <div className="order-3 lg:order-2">
-          <Navigation items={items} menuLabel={menuLabel} compactControls={compactControls} />
+          <Navigation items={items} activeHref={activeHref} menuLabel={menuLabel} compactControls={compactControls} />
         </div>
         <div className="order-2 ml-auto hidden items-center gap-3 md:flex lg:order-3 lg:ml-0 lg:gap-6">{controls}</div>
       </div>

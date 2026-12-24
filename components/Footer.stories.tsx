@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Footer } from "./Footer";
 
 const description = `
-Підвал сайту: великий напис-прикраса, гасло, рядок з правами й посилання на профілі.
+Підвал сайту: великий напис-прикраса, гасло, рядок з правами й посилання на сторінки та профілі.
 
 ### Параметри
 
@@ -11,7 +11,7 @@ const description = `
 | \`wordmark\` | великий напис | обовʼязковий |
 | \`tagline\` | гасло списком рядків | обовʼязковий |
 | \`copyright\` | рядок з правами | обовʼязковий |
-| \`links\` | посилання: \`label\` і \`href\`, відкриваються в новій вкладці | обовʼязковий |
+| \`links\` | посилання: \`label\` і \`href\`, зовнішні (\`https\`) відкриваються в новій вкладці, внутрішні (\`/about\`) у тій самій | обовʼязковий |
 
 ### Варіанти і стани
 
@@ -51,6 +51,8 @@ const meta = {
     tagline: ["Clear ideas.", "Considered design."],
     copyright: "© 2026 Diana Luppu",
     links: [
+      { label: "About", href: "/about" },
+      { label: "Contact", href: "/contact" },
       { label: "Behance", href: "https://www.behance.net/dianaluppu" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/diana-luppu-190793200/" },
     ],

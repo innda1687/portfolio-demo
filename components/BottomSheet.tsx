@@ -5,6 +5,8 @@ import { createPortal } from "react-dom";
 import { Button } from "./Button";
 
 export type BottomSheetProps = {
+  /** `id` панелі, щоб її можна було відкрити ще й іншою кнопкою (`showModal()`). */
+  id?: string;
   /** Текст кнопки, що відкриває панель. */
   triggerLabel: string;
   /** Заголовок панелі. */
@@ -20,7 +22,7 @@ export type BottomSheetProps = {
 };
 
 /** Кнопка й панель, що виїжджає знизу поверх сторінки. Панель бере тему сторінки, а не блока з кнопкою. */
-export function BottomSheet({ triggerLabel, title, closeLabel, note, intro, children }: BottomSheetProps) {
+export function BottomSheet({ id, triggerLabel, title, closeLabel, note, intro, children }: BottomSheetProps) {
   /* Рідний dialog: сам утримує фокус, закривається клавішею Esc і повертає фокус на кнопку. */
   const dialog = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -43,6 +45,7 @@ export function BottomSheet({ triggerLabel, title, closeLabel, note, intro, chil
       {inBrowser &&
         createPortal(
           <dialog
+            id={id}
             ref={dialog}
             aria-labelledby={titleId}
             /* Клік по затемненню потрапляє в сам dialog: вміст займає його повністю. */

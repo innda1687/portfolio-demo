@@ -25,6 +25,7 @@ const description = `
 | \`visible\` | показана чи схована | обовʼязковий |
 | \`name\` | імʼя, веде на початок сторінки | обовʼязковий |
 | \`items\` | пункти меню, як у \`Navigation\` | обовʼязковий |
+| \`activeHref\` | \`href\` поточної сторінки, пункт підкреслений | немає |
 | \`menuLabel\` | назва кнопки меню на вузькому екрані | обовʼязковий |
 | \`controls\` | те саме, що праворуч у шапці: мови, тема, кнопка; на телефоні сховане | обовʼязковий |
 | \`compactControls\` | мови й тема, які на телефоні лежать у відкритому меню | немає |
@@ -62,6 +63,7 @@ const meta = {
     visible: { control: "boolean" },
     name: { control: "text" },
     menuLabel: { control: "text" },
+    activeHref: { control: "select", options: [undefined, "#work", "#reviews", "#about", "#contact"] },
     items: { control: "object" },
     controls: { control: false },
     compactControls: { control: false },

@@ -10,7 +10,6 @@ import rainbowsoffers from "@/assets/rainbowsoffers.png";
 import smartgravity from "@/assets/smartgravity.png";
 import { BottomSheet } from "@/components/BottomSheet";
 import { Button } from "@/components/Button";
-import { CareerList } from "@/components/CareerList";
 import { ContactCard } from "@/components/ContactCard";
 import { InfoCard } from "@/components/InfoCard";
 import { RecommendationCard } from "@/components/RecommendationCard";
@@ -23,10 +22,7 @@ import {
   EMAIL,
   LINKEDIN,
   aiTools,
-  career,
-  careerYears,
   designTools,
-  industries,
   recommendations,
   recommendationTranslations,
 } from "./content";
@@ -77,8 +73,13 @@ export function HomeScreen() {
         </h1>
         <p className="mt-6 text-lead text-ink-muted">{t.intro}</p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Button href={`mailto:${EMAIL}`} variant="dark" arrow>
-            {t.emailMe}
+          {/* Відкриває ту саму панель із формою, що й кнопка в блоці контактів. */}
+          <Button
+            variant="dark"
+            arrow
+            onClick={() => document.querySelector<HTMLDialogElement>("#request-sheet")?.showModal()}
+          >
+            {t.form.bookCall}
           </Button>
           <Button href="#work" variant="secondary" arrow>
             {t.seeWork}
@@ -160,27 +161,16 @@ export function HomeScreen() {
 
       <section id="about" aria-labelledby="about-title" className="mt-section-sm scroll-mt-section lg:col-span-3">
         <p className="font-mono text-label uppercase text-ink-muted">{t.aboutLabel}</p>
-        <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-          <h2 id="about-title" className="text-heading text-ink">
-            {t.aboutTitle.map((line) => (
-              <span key={line} className="block">
-                {line}
-              </span>
-            ))}
-          </h2>
-          <p className="font-mono text-label uppercase text-ink-muted">{careerYears}</p>
-        </div>
-        <div className="mt-8 grid gap-4 lg:grid-cols-5">
-          <div className="flex flex-col gap-6 rounded-card bg-surface p-8 lg:col-span-2">
-            <p className="font-mono text-label uppercase text-link">{t.storyLabel}</p>
-            <p className="text-lead text-ink-muted">{t.story}</p>
-            <p className="mt-auto font-mono text-label uppercase text-link">{industries}</p>
-          </div>
-          <div className="lg:col-span-3">
-            <CareerList jobs={career.map((job, index) => ({ ...job, ...t.jobs[index] }))} />
-          </div>
-        </div>
-        <div className="mt-8">
+        <h2 id="about-title" className="mt-3 text-heading text-ink">
+          {t.aboutTitle.map((line) => (
+            <span key={line} className="block">
+              {line}
+            </span>
+          ))}
+        </h2>
+        {/* Коротко: повна історія й досвід роботи на сторінці /about. */}
+        <p className="mt-4 text-lead text-ink-muted">{t.aboutShort}</p>
+        <div className="mt-6">
           <Button href="/about" variant="secondary" arrow>
             {t.aboutMore}
           </Button>
@@ -200,6 +190,7 @@ export function HomeScreen() {
           text={t.contactText}
         >
           <BottomSheet
+            id="request-sheet"
             triggerLabel={t.form.bookCall}
             title={t.form.sheetTitle}
             closeLabel={t.form.close}

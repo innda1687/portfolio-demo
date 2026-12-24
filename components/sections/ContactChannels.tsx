@@ -12,7 +12,7 @@ const RESUME = {
   ua: "/EN_CV_Digital_Brand_UXUI_Designer_Diana_Luppu.pdf",
 };
 
-/** Канали зв’язку: пошта текстом, кнопка копіювання, профілі. Від lg у рядок, нижче одне під одним. */
+/** Канали зв’язку: пошта посиланням, кнопка копіювання, профілі. Від lg у рядок, нижче одне під одним. */
 export function ContactChannels() {
   const { t, language } = useLanguage();
   const [copy, setCopy] = useState<"idle" | "done" | "failed">("idle");
@@ -32,7 +32,14 @@ export function ContactChannels() {
       aria-label={t.contactPage.channelsLabel}
       className="flex scroll-mt-section flex-col gap-6 lg:flex-row lg:flex-wrap lg:items-center lg:gap-4"
     >
-      <p className="text-title text-ink">{EMAIL}</p>
+      <p className="text-title text-ink">
+        <a
+          href={`mailto:${EMAIL}`}
+          className="underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+        >
+          {EMAIL}
+        </a>
+      </p>
       <div className="flex flex-wrap items-center gap-4">
         <div className="w-full lg:w-auto">
           <Button variant="primary" fullWidth onClick={copyEmail}>

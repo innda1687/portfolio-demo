@@ -168,6 +168,8 @@ export const content = {
     },
     tagline: ["Clear ideas.", "Considered design."],
     storyLabel: "The story so far",
+    aboutShort:
+      "I’m a designer with more than seven years of experience in brand identity, digital products and visual communication. I work both strategically and hands-on, from research and concept to websites and prototypes.",
     aboutMore: "More about me",
     contactMore: "All contact options",
     story:
@@ -277,6 +279,8 @@ export const content = {
     },
     tagline: ["Klare idéer.", "Gennemtænkt design."],
     storyLabel: "Historien indtil nu",
+    aboutShort:
+      "Jeg er designer med mere end syv års erfaring inden for brandidentitet, digitale produkter og visuel kommunikation. Jeg arbejder både strategisk og praktisk, fra research og koncept til hjemmesider og prototyper.",
     aboutMore: "Mere om mig",
     contactMore: "Alle kontaktmuligheder",
     story:
@@ -387,6 +391,8 @@ export const content = {
     },
     tagline: ["Чіткі ідеї.", "Продуманий дизайн."],
     storyLabel: "Моя історія",
+    aboutShort:
+      "Я дизайнерка з понад сімома роками досвіду в айдентиці, цифрових продуктах і візуальних комунікаціях. Працюю і стратегічно, і руками: від досліджень та концепції до сайтів і прототипів.",
     aboutMore: "Більше про мене",
     contactMore: "Усі способи зв’язку",
     story:
