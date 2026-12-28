@@ -5,8 +5,8 @@ import { useId } from "react";
 export type WorkCardProps = {
   /** Куди веде картка. Зовнішня адреса відкривається в новій вкладці. */
   href: string;
-  /** Обкладинка, імпортована з теки `assets`. */
-  cover: StaticImageData;
+  /** Обкладинка: імпорт із теки `assets` або адреса файлу з `public` (так приходять кейси). */
+  cover: StaticImageData | string;
   /** Опис обкладинки для читачів екрана. Порожній, якщо вона нічого не додає до назви. */
   coverAlt?: string;
   /** Назва роботи. */
@@ -35,6 +35,8 @@ export function WorkCard({ href, cover, coverAlt = "", title, description, actio
     >
       <Image
         src={cover}
+        /* Для адреси з public розмір невідомий: задаємо пропорцію обкладинки, решту робить object-cover. */
+        {...(typeof cover === "string" && { width: 1182, height: 640 })}
         alt={coverAlt}
         sizes="(max-width: 767px) 100vw, 591px"
         className="aspect-cover h-auto w-full rounded-card object-cover"

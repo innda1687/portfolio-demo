@@ -8,6 +8,7 @@
 
 - У `app/layout.tsx`: `div#top` з полями `px-4 pb-8 md:px-8`, всередині контейнер `mx-auto max-w-content`.
 - Порядок усередині контейнера: шапка, вміст сторінки (`children`), підвал.
+- Обгортку малює `app/SiteFrame.tsx`: адмінка `/keystatic` показується без неї.
 - Мову й тексти дає `LanguageProvider` (`app/LanguageProvider.tsx`): він же ставить `lang` і заголовок документа. Сторінки беруть тексти через `useLanguage()`.
 
 ## Шапка (`app/SiteHeader.tsx`)

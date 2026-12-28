@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Дає відкривати dev-сервер за адресою 127.0.0.1, а не лише localhost. */
+  allowedDevOrigins: ["127.0.0.1"],
   cacheComponents: true,
+  /* Кейси читаються з файлів: беремо їх і в серверну збірку, щоб сторінка могла оновити кеш на сайті. */
+  outputFileTracingIncludes: { "/": ["./content/**/*"] },
   partialPrefetching: true,
   /* Storybook збирається в public/storybook: коротка адреса /storybook веде на його сторінку. */
   async redirects() {

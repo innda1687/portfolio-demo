@@ -1,13 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import bleghule from "@/assets/bleghule.png";
-import legore from "@/assets/legore.png";
-import moli from "@/assets/moli.png";
-import optim8 from "@/assets/optim8.png";
 import portrait from "@/assets/portrait.jpg";
-import rainbowsoffers from "@/assets/rainbowsoffers.png";
-import smartgravity from "@/assets/smartgravity.png";
 import { BottomSheet } from "@/components/BottomSheet";
 import { Button } from "@/components/Button";
 import { ContactCard } from "@/components/ContactCard";
@@ -15,6 +9,7 @@ import { InfoCard } from "@/components/InfoCard";
 import { RecommendationCard } from "@/components/RecommendationCard";
 import { Toolkit } from "@/components/Toolkit";
 import { WorkCard } from "@/components/WorkCard";
+import type { Case } from "@/lib/cases";
 import { useLanguage } from "./LanguageProvider";
 import { RequestForm } from "./RequestForm";
 import {
@@ -27,17 +22,7 @@ import {
   recommendationTranslations,
 } from "./content";
 
-/* Порядок як у макеті. Сторінок кейсів ще немає, тому картки ведуть на Behance. */
-const works = [
-  { name: "SmartGravity", type: "logo", cover: smartgravity },
-  { name: "Moli", type: "packaging", cover: moli },
-  { name: "Legore", type: "logo", cover: legore },
-  { name: "Rainbowsoffers", type: "ecommerce", cover: rainbowsoffers },
-  { name: "Optim8", type: "dashboard", cover: optim8 },
-  { name: "Bleghule Vingård", type: "packaging", cover: bleghule },
-] as const;
-
-export function HomeScreen() {
+export function HomeScreen({ cases }: { cases: Case[] }) {
   const { language, t } = useLanguage();
   /* Рядок біля кнопок заявки: той самий статус, що й у картці вгорі. */
   const availability = (
@@ -126,10 +111,11 @@ export function HomeScreen() {
           <p className="font-mono text-label uppercase text-ink-muted">{t.workAside}</p>
         </div>
         <ul className="mt-8 grid gap-x-4 gap-y-8 md:grid-cols-2">
-          {works.map((work) => (
-            <li key={work.name}>
+          {/* Кейси редагуються в /keystatic. Сторінок кейсів ще немає, тому без власного посилання — Behance. */}
+          {cases.map((work) => (
+            <li key={work.slug}>
               <WorkCard
-                href={BEHANCE}
+                href={work.link ?? BEHANCE}
                 cover={work.cover}
                 title={`${work.name} · ${t.workTypes[work.type]}`}
                 actionLabel={t.viewWork}

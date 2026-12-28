@@ -21,6 +21,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const pathname = usePathname();
 
   useEffect(() => {
+    /* В адмінки своя назва вкладки й мова. */
+    if (pathname.startsWith("/keystatic")) return;
     document.documentElement.lang = htmlLang[language];
     const title =
       pathname === "/about" ? t.about.docTitle : pathname === "/contact" ? t.contactPage.docTitle : t.docTitle;

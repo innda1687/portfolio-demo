@@ -61,6 +61,15 @@
 - Отримувач заявок: змінна `CONTACT_EMAIL`; якщо її немає, пошта з `app/content.ts`. Поки відправник `onboarding@resend.dev`, отримувач має бути поштою акаунта Resend.
 - Файли `.env*` не відкриваємо й не читаємо; у Git вони не потрапляють.
 
+## Кейси та Keystatic
+
+- Картки «Вибрані роботи» на головній беруться з `content/cases/*.yaml`, обкладинки з `public/images/cases/`. Поля описані в `keystatic.config.ts`, читає їх `lib/cases.ts`.
+- Адмінка: `/keystatic`, без шапки й підвалу (`app/SiteFrame.tsx`). Локально відкривати за `http://127.0.0.1:3000/keystatic`.
+- На живому сайті GitHub-режим: збереження комітиться прямо в `main` і публікує сайт. Перед пушем спершу підтягуй ці коміти (`git pull`).
+- Локально локальний режим. GitHub-режим на один запуск: `NEXT_PUBLIC_KEYSTATIC_GITHUB=1` разом із `npm run dev`.
+- Змінні (локально в `.env`, на сайті у Vercel): `KEYSTATIC_GITHUB_CLIENT_ID`, `KEYSTATIC_GITHUB_CLIENT_SECRET`, `KEYSTATIC_SECRET`, `NEXT_PUBLIC_KEYSTATIC_GITHUB_APP_SLUG`. Без них збірка проходить, а вхід в адмінку на сайті не працює.
+- Новий тип роботи додається в `keystatic.config.ts` і в `workTypes` в `app/content.ts`.
+
 ## Правила
 
 - Шапка і футер — лише в `app/layout.tsx`, сторінки їх не повторюють.

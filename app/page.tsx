@@ -1,5 +1,6 @@
-﻿import { HomeScreen } from "./HomeScreen";
+import { getCases } from "@/lib/cases";
+import { HomeScreen } from "./HomeScreen";
 
-export default function Home() {
-  return <HomeScreen />;
+export default async function Home() {
+  return <HomeScreen cases={await getCases()} />;
 }
