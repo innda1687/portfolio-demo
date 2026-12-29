@@ -1,0 +1,33 @@
+name: ProSafety Mobile App · Web Dashboard · QR & NFC Authentication · 2025
+type: dashboard
+order: 1
+draft: false
+date: 2025-12-19
+cover: >-
+  /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/cover.png
+problem:
+  en: >-
+    Machine manuals live in binders no one can find.
+
+    On a busy factory floor, downtime is expensive. ProSafety stickers every
+    machine with a QR code or NFC chip, so a worker can pull the exact PDF in
+    two taps — even without an account.
+process: {}
+solution:
+  en: >-
+    One scan to access everything — identity, manuals, and compliance.
+
+    ProSafety turns every machine into a self-service information hub. Workers
+    scan a QR code or tap an NFC chip to instantly log in, access relevant
+    documents, and print PDFs — no paper, no waiting, no lost binders.
+result: {}
+gallery:
+  - image: >-
+      /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/0/image.png
+    alt: 01 · Overview
+  - image: >-
+      /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/1/image.png
+    alt: 02 · Onboarding
+  - image: >-
+      /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/2/image.png
+    alt: "03 · \_Information Architecture"
