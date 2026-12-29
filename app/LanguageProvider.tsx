@@ -24,6 +24,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     /* В адмінки своя назва вкладки й мова. */
     if (pathname.startsWith("/keystatic")) return;
     document.documentElement.lang = htmlLang[language];
+    /* Назву вкладки кейса дає metadata: це імʼя проєкту, перекладати нічого. */
+    if (pathname.startsWith("/work/")) return;
     const title =
       pathname === "/about" ? t.about.docTitle : pathname === "/contact" ? t.contactPage.docTitle : t.docTitle;
     const apply = () => {

@@ -111,11 +111,11 @@ export function HomeScreen({ cases }: { cases: Case[] }) {
           <p className="font-mono text-label uppercase text-ink-muted">{t.workAside}</p>
         </div>
         <ul className="mt-8 grid gap-x-4 gap-y-8 md:grid-cols-2">
-          {/* Кейси редагуються в /keystatic. Сторінок кейсів ще немає, тому без власного посилання — Behance. */}
+          {/* Кейси редагуються в /keystatic. Картка веде на /work/slug, а поки кейс порожній — на Behance. */}
           {cases.map((work) => (
             <li key={work.slug}>
               <WorkCard
-                href={work.link ?? BEHANCE}
+                href={work.hasPage ? `/work/${work.slug}` : (work.link ?? BEHANCE)}
                 cover={work.cover}
                 title={`${work.name} · ${t.workTypes[work.type]}`}
                 actionLabel={t.viewWork}
