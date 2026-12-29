@@ -26,7 +26,7 @@ export default config({
       label: "Кейси",
       slugField: "name",
       path: "content/cases/*",
-      columns: ["name", "type", "order"],
+      columns: ["name", "type", "order", "date"],
       schema: {
         name: fields.slug({ name: { label: "Назва", validation: { isRequired: true } } }),
         /* Значення мають збігатися з ключами workTypes у app/content.ts: звідти беруться переклади. */
@@ -46,6 +46,7 @@ export default config({
           defaultValue: 100,
           validation: { isRequired: true },
         }),
+        date: fields.date({ label: "Дата", description: "На головній стоять чотири найновіші. Без дати — за порядком." }),
         cover: fields.image({
           label: "Обкладинка",
           description: "Горизонтальна, приблизно 1182 × 640 пікселів.",

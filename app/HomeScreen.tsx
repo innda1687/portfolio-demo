@@ -8,10 +8,11 @@ import { ContactCard } from "@/components/ContactCard";
 import { InfoCard } from "@/components/InfoCard";
 import { RecommendationCard } from "@/components/RecommendationCard";
 import { Toolkit } from "@/components/Toolkit";
-import { WorkCard } from "@/components/WorkCard";
 import type { Case } from "@/lib/cases";
 import { useLanguage } from "./LanguageProvider";
 import { RequestForm } from "./RequestForm";
+import { workLabels } from "./work/labels";
+import { WorkList } from "./work/WorkList";
 import {
   BEHANCE,
   EMAIL,
@@ -106,23 +107,16 @@ export function HomeScreen({ cases }: { cases: Case[] }) {
         <p className="font-mono text-label uppercase text-ink-muted">{t.workLabel}</p>
         <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
           <h2 id="work-title" className="text-heading text-ink">
-            {t.workTitle}
+            {workLabels[language].latestTitle}
           </h2>
           <p className="font-mono text-label uppercase text-ink-muted">{t.workAside}</p>
         </div>
-        <ul className="mt-8 grid gap-x-4 gap-y-8 md:grid-cols-2">
-          {/* Кейси редагуються в /keystatic. Картка веде на /work/slug, а поки кейс порожній — на Behance. */}
-          {cases.map((work) => (
-            <li key={work.slug}>
-              <WorkCard
-                href={work.hasPage ? `/work/${work.slug}` : (work.link ?? BEHANCE)}
-                cover={work.cover}
-                title={`${work.name} · ${t.workTypes[work.type]}`}
-                actionLabel={t.viewWork}
-              />
-            </li>
-          ))}
-        </ul>
+        <WorkList cases={cases} />
+        <div className="mt-8">
+          <Button href="/work" variant="secondary" arrow>
+            {workLabels[language].all}
+          </Button>
+        </div>
       </section>
 
       <section id="reviews" aria-labelledby="reviews-title" className="mt-section-sm scroll-mt-section lg:col-span-3">

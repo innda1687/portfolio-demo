@@ -22,4 +22,9 @@ export async function getCases() {
     .sort((a, b) => a.order - b.order || a.name.localeCompare(b.name));
 }
 
+/** Найновіші спершу за полем «Дата»; кейси без дати йдуть після них у звичному порядку. */
+export function latestCases<T extends { date: string | null }>(cases: T[], count: number) {
+  return [...cases].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "")).slice(0, count);
+}
+
 export type Case = Awaited<ReturnType<typeof getCases>>[number];

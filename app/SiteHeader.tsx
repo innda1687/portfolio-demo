@@ -10,14 +10,16 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { EMAIL } from "./content";
 import { useLanguage } from "./LanguageProvider";
 
-/* Work і Reviews — секції головної (коса риска дає працювати з будь-якої сторінки), About і Contact — окремі сторінки. */
-const navTargets = ["/#work", "/#reviews", "/about", "/contact"];
+/* Reviews — секція головної (коса риска дає працювати з будь-якої сторінки), решта — окремі сторінки. */
+const navTargets = ["/work", "/#reviews", "/about", "/contact"];
 
 /** Шапка сайту й плаваюче меню. Стоять у app/layout.tsx, сторінки їх не повторюють. */
 export function SiteHeader() {
   const { language, setLanguage, t } = useLanguage();
   /* Виділяється лише сторінка: на головній жоден пункт не активний. */
   const pathname = usePathname();
+  /* На сторінці кейсу виділений пункт Work. */
+  const activeHref = pathname.startsWith("/work/") ? "/work" : pathname;
   const navItems = t.nav.map((label, index) => ({ label, href: navTargets[index] }));
   /* Ті самі елементи стоять у шапці й у плаваючому меню. */
   const headerControls = (action: ReactNode) => (
@@ -45,7 +47,7 @@ export function SiteHeader() {
         visible={scrolled}
         name="Diana Luppu"
         items={navItems}
-        activeHref={pathname}
+        activeHref={activeHref}
         menuLabel={t.menu}
         compactControls={headerControls(null)}
         controls={headerControls(
@@ -60,7 +62,7 @@ export function SiteHeader() {
       >
         <p className="order-1 text-title whitespace-nowrap text-ink">Diana Luppu</p>
         <div className="order-2 md:order-3 lg:order-2">
-          <Navigation items={navItems} activeHref={pathname} menuLabel={t.menu} compactControls={headerControls(null)} />
+          <Navigation items={navItems} activeHref={activeHref} menuLabel={t.menu} compactControls={headerControls(null)} />
         </div>
         {/* На телефоні мови й тема лежать у відкритому меню. */}
         <div className="order-3 hidden items-center gap-3 md:order-2 md:ml-auto md:flex lg:order-3 lg:ml-0 lg:gap-6">

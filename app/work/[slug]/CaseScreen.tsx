@@ -18,7 +18,7 @@ export function CaseScreen({ work }: { work: Case }) {
   return (
     <main className="flex flex-col gap-4">
       <header className="flex flex-col items-start gap-3 py-6">
-        <Button href="/#work" variant="secondary">
+        <Button href="/work" variant="secondary">
           {labels.back}
         </Button>
         <p className="mt-6 font-mono text-label uppercase text-ink-muted">{t.workTypes[work.type]}</p>

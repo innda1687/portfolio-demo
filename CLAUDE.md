@@ -80,6 +80,7 @@
 - План сайту: [docs/plan-saytu-portfolio.md](docs/plan-saytu-portfolio.md)
 - Спільне для всіх сторінок (шапка, підвал, обгортка): [docs/layout.md](docs/layout.md)
 - Головна `/`: [docs/homepage.md](docs/homepage.md)
+- Роботи `/work` і кейси: [docs/work.md](docs/work.md)
 - Про мене `/about`: [docs/about.md](docs/about.md)
 - Контакти `/contact`: [docs/contact.md](docs/contact.md)
 - Storybook на сайті: `/storybook` (збирається разом із сайтом командою `npm run build`; `public/storybook` не редагуй).

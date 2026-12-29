@@ -13,6 +13,7 @@ export function SiteFooter() {
       tagline={t.tagline}
       copyright="© 2026 Diana Luppu"
       links={[
+        { label: t.nav[0], href: "/work" },
         { label: t.nav[2], href: "/about" },
         { label: t.nav[3], href: "/contact" },
         { label: "Behance", href: BEHANCE },

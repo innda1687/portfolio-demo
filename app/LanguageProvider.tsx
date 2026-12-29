@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Language } from "@/components/LanguageSwitcher";
 import { content, htmlLang } from "./content";
+import { workLabels } from "./work/labels";
 
 type LanguageContextValue = {
   language: Language;
@@ -27,7 +28,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     /* Назву вкладки кейса дає metadata: це імʼя проєкту, перекладати нічого. */
     if (pathname.startsWith("/work/")) return;
     const title =
-      pathname === "/about" ? t.about.docTitle : pathname === "/contact" ? t.contactPage.docTitle : t.docTitle;
+      pathname === "/work" ? workLabels[language].docTitle : pathname === "/about" ? t.about.docTitle : pathname === "/contact" ? t.contactPage.docTitle : t.docTitle;
     const apply = () => {
       if (document.title !== title) document.title = title;
     };
