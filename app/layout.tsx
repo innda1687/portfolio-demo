@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { fontVariables } from "./fonts";
 import "./globals.css";
 import { LanguageProvider } from "./LanguageProvider";
+import { PreviewNotice } from "./preview/PreviewNotice";
 import { SiteFooter } from "./SiteFooter";
 import { SiteFrame } from "./SiteFrame";
 import { SiteHeader } from "./SiteHeader";
@@ -27,7 +28,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Suspense>
           <LanguageProvider>
             {/* Спільна обгортка сторінки: поля й ширина контенту. Шапка і футер лише тут. */}
-            <SiteFrame header={<SiteHeader />} footer={<SiteFooter />}>
+            <SiteFrame
+              header={
+                <>
+                  <PreviewNotice />
+                  <SiteHeader />
+                </>
+              }
+              footer={<SiteFooter />}
+            >
               {children}
             </SiteFrame>
           </LanguageProvider>

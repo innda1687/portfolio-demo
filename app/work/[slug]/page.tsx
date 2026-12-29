@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getCases } from "@/lib/cases";
+import { getCases, getPublishedCases } from "@/lib/cases";
 import { CaseScreen } from "./CaseScreen";
 
 /* Сторінки всіх кейсів збираються наперед: новий кейс із /keystatic запускає нову збірку. */
 export async function generateStaticParams() {
-  return (await getCases()).map(({ slug }) => ({ slug }));
+  const slugs = (await getPublishedCases()).map(({ slug }) => ({ slug }));
+  /* Next вимагає хоча б одну адресу, навіть коли всі кейси — чернетки. Ця дає 404. */
+  return slugs.length > 0 ? slugs : [{ slug: "_" }];
 }
 
 /* Відомі кейси й так готові наперед; для невідомої адреси чекаємо відповіді сервера. */

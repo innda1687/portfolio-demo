@@ -35,6 +35,8 @@ export function WorkCard({ href, cover, coverAlt = "", title, description, actio
     >
       <Image
         src={cover}
+        /* Картинки превʼю йдуть через закритий маршрут: оптимізатор не має до нього доступу. */
+        unoptimized={typeof cover === "string" && cover.startsWith("/preview/")}
         /* Для адреси з public розмір невідомий: задаємо пропорцію обкладинки, решту робить object-cover. */
         {...(typeof cover === "string" && { width: 1182, height: 640 })}
         alt={coverAlt}

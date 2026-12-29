@@ -27,6 +27,7 @@ export function CaseScreen({ work }: { work: Case }) {
 
       <Image
         src={work.cover}
+        unoptimized={work.cover.startsWith("/preview/")}
         alt=""
         width={1182}
         height={640}
@@ -50,10 +51,11 @@ export function CaseScreen({ work }: { work: Case }) {
         );
       })}
 
-      {work.gallery.map(({ image, alt }) => (
+      {work.gallery.map(({ image, alt }) => image && (
         <Image
           key={image}
           src={image}
+          unoptimized={image.startsWith("/preview/")}
           alt={alt}
           width={1182}
           height={640}
