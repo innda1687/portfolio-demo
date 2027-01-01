@@ -25,17 +25,6 @@ export function CaseScreen({ work }: { work: Case }) {
         <h1 className="text-heading text-ink md:text-display-sm">{work.name}</h1>
       </header>
 
-      <Image
-        src={work.cover}
-        unoptimized={work.cover.startsWith("/preview/")}
-        alt=""
-        width={1182}
-        height={640}
-        sizes={imageSizes}
-        preload
-        className="aspect-cover h-auto w-full rounded-card object-cover"
-      />
-
       {sections.map((section) => {
         /* Немає перекладу: показуємо англійський текст і позначаємо його мову. */
         const translated = work[section][language].trim();

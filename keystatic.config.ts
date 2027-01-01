@@ -52,7 +52,7 @@ export default config({
         date: fields.date({ label: "Дата", description: "На головній стоять чотири найновіші. Без дати — за порядком." }),
         cover: fields.image({
           label: "Обкладинка",
-          description: "Горизонтальна, приблизно 1182 × 640 пікселів.",
+          description: "Для картки на головній і /work; на сторінці кейсу не показується. Горизонтальна, приблизно 1182 × 640 пікселів.",
           directory: "public/images/cases",
           publicPath: "/images/cases/",
           validation: { isRequired: true },
