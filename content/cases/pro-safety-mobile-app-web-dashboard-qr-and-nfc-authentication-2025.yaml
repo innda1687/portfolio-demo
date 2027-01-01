@@ -71,6 +71,28 @@ process:
     and reusable components.
 
     Reviewing opportunities to improve the desktop dashboard experience.
+  dk: >-
+    Projektet omfattede analyse af brugerbehov, strukturering af
+    mobilapplikationen og udvikling af brugergrænsefladen.
+
+    De vigtigste faser omfattede:
+
+    Analyse af brugerbehov og arbejdsgange i forbindelse med udstyr.
+
+    Design af User Flow til adgang via QR-kode og NFC.
+
+    Strukturering af navigation mellem maskiner, mapper og dokumenter.
+
+    Design af visning af teknisk dokumentation.
+
+    Udvikling af formularen til indsendelse af kommentarer.
+
+    Design af brugerprofil og applikationsindstillinger.
+
+    Udvikling af det visuelle designsystem med farver, typografi, knapper og
+    genanvendelige komponenter.
+
+    Analyse af muligheder for at forbedre brugeroplevelsen i Desktop Dashboard.
   ua: >-
     Робота над проєктом включала аналіз користувацьких сценаріїв, створення
     структури мобільного застосунку та розробку інтерфейсів.
@@ -114,6 +136,25 @@ solution:
     As part of the UX/UI improvement concept, additional features were proposed,
     including document search, scan confirmation, error handling, photo
     attachments and comment status tracking.
+  dk: >-
+    ProSafety er et digitalt system, der giver hurtig adgang til teknisk
+    dokumentation for maskiner og udstyr via QR-koder og NFC-tags.
+
+    Mobilapplikationen giver brugerne mulighed for at:
+
+    Få adgang til systemet via QR-kode eller NFC.
+
+    Navigere mellem maskiner og dokumentmapper.
+
+    Åbne tekniske manualer og PDF-dokumenter.
+
+    Tilføje kommentarer til dokumentationen.
+
+    Indsende information om identificerede problemer.
+
+    Som en del af UX/UI-forbedringskonceptet er der desuden foreslået funktioner
+    som dokumentsøgning, bekræftelse af scanning, fejlhåndtering, vedhæftning af
+    billeder og mulighed for at følge kommentarernes status.
   ua: >-
     ProSafety — цифрова система, яка забезпечує швидкий доступ до документації
     обладнання за допомогою QR-кодів та NFC-міток.
@@ -155,6 +196,25 @@ result:
 
     Main goal: to make technical information faster to access, easier to
     understand and more convenient to use in everyday workflows.
+  dk: >-
+    Projektet resulterede i et digitalt interaktionskoncept, der forbinder
+    brugere, udstyr og teknisk dokumentation.
+
+    De foreslåede UX/UI-forbedringer har til formål at:
+
+    Reducere antallet af trin ved adgang til dokumentation.
+
+    Forenkle navigationen mellem udstyr og dokumenter.
+
+    Forbedre processen for indsendelse af kommentarer og information.
+
+    Gøre QR- og NFC-interaktion mere intuitiv.
+
+    Skabe et ensartet visuelt udtryk på tværs af mobilapplikationen og
+    administrationssystemet.
+
+    Hovedmålet: at gøre teknisk information hurtigere tilgængelig, lettere at
+    forstå og mere praktisk i det daglige arbejde.
   ua: >-
     Результатом роботи стала концепція зручної цифрової взаємодії між
     користувачем, обладнанням та документацією.
