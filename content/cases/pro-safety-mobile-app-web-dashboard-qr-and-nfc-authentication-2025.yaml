@@ -4,23 +4,177 @@ order: 1
 draft: false
 date: 2025-12-19
 cover: >-
-  /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/cover.png
+  /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/cover.jpg
 problem:
   en: >-
-    Machine manuals live in binders no one can find.
+    When working with machinery and industrial equipment, users need quick and
+    convenient access to technical documentation, manuals and machine-specific
+    information.
 
-    On a busy factory floor, downtime is expensive. ProSafety stickers every
-    machine with a QR code or NFC chip, so a worker can pull the exact PDF in
-    two taps — even without an account.
-process: {}
+
+    Traditional document retrieval can be time-consuming. In addition, reporting
+    issues, sharing photos and submitting feedback may involve disconnected or
+    inefficient communication processes.
+
+
+    The challenge was to create a simple digital solution that connects
+    equipment identification, document access and communication between users
+    and administrators.
+  dk: >-
+    Når medarbejdere arbejder med maskiner og teknisk udstyr, har de brug for
+    hurtig og nem adgang til teknisk dokumentation, manualer og information om
+    det enkelte udstyr.
+
+
+    Traditionel søgning efter dokumenter kan være tidskrævende. Derudover kan
+    indberetning af problemer, deling af billeder og fremsendelse af kommentarer
+    foregå gennem forskellige og mindre effektive kommunikationskanaler.
+
+
+    Udfordringen var derfor at skabe en enkel digital løsning, der samler
+    identifikation af udstyr, adgang til dokumentation og kommunikation mellem
+    brugere og administratorer.
+  ua: >-
+    Під час роботи з обладнанням користувачам необхідно швидко знаходити
+    технічну документацію, інструкції та інформацію про конкретні машини.
+
+
+    Традиційний пошук документів може займати багато часу. Крім того,
+    передавання зауважень, фотографій та інформації про проблеми не завжди
+    відбувається централізовано та зручно.
+
+
+    Виникла потреба у простому цифровому рішенні, яке об'єднує доступ до
+    документації, сканування QR-кодів і NFC, а також комунікацію між
+    користувачами та адміністраторами.
+process:
+  en: >-
+    The project involved analysing user scenarios, structuring the mobile
+    application and designing the user interface.
+
+
+    Key stages included:
+
+    Analysing user needs and equipment-related workflows.
+
+    Designing user flows for QR code and NFC access.
+
+    Structuring navigation between machines, folders and documents.
+
+    Designing the technical document viewer.
+
+    Creating the comment submission interface.
+
+    Designing the user profile and application settings.
+
+    Developing the visual design system, including colours, typography, buttons
+    and reusable components.
+
+    Reviewing opportunities to improve the desktop dashboard experience.
+  ua: >-
+    Робота над проєктом включала аналіз користувацьких сценаріїв, створення
+    структури мобільного застосунку та розробку інтерфейсів.
+
+
+    Основні етапи:
+
+    Аналіз потреб користувачів та логіки взаємодії з обладнанням.
+
+    Проєктування User Flow для входу через QR-код та NFC.
+
+    Створення структури навігації між обладнанням, папками та документами.
+
+    Розробка інтерфейсу перегляду технічної документації.
+
+    Проєктування форми додавання коментарів.
+
+    Розробка профілю користувача та налаштувань.
+
+    Створення візуальної системи UI: кольори, типографіка, кнопки та компоненти.
+
+    Аналіз можливостей покращення взаємодії з Desktop Dashboard.
 solution:
   en: >-
-    One scan to access everything — identity, manuals, and compliance.
+    ProSafety is a digital system designed to provide quick access to equipment
+    documentation through QR codes and NFC tags.
 
-    ProSafety turns every machine into a self-service information hub. Workers
-    scan a QR code or tap an NFC chip to instantly log in, access relevant
-    documents, and print PDFs — no paper, no waiting, no lost binders.
-result: {}
+
+    The mobile application allows users to:
+
+    Access the system using QR codes or NFC.
+
+    Navigate through equipment and document folders.
+
+    View technical manuals and PDF documents.
+
+    Add comments to documentation.
+
+    Submit information about identified issues.
+
+    As part of the UX/UI improvement concept, additional features were proposed,
+    including document search, scan confirmation, error handling, photo
+    attachments and comment status tracking.
+  ua: >-
+    ProSafety — цифрова система, яка забезпечує швидкий доступ до документації
+    обладнання за допомогою QR-кодів та NFC-міток.
+
+
+    Мобільний застосунок дозволяє:
+
+    Авторизуватися або отримати доступ через QR-код чи NFC.
+
+    Знаходити обладнання та відповідні папки.
+
+    Переглядати технічні інструкції та PDF-документи.
+
+    Додавати коментарі до документації.
+
+    Надсилати інформацію про виявлені проблеми.
+
+    У межах UX/UI-покращень також запропоновано додати пошук документів,
+    підтвердження успішного сканування, обробку помилок, прикріплення фотографій
+    та відстеження статусу коментарів.
+result:
+  en: >-
+    The project resulted in a digital interaction concept connecting users,
+    equipment and technical documentation.
+
+
+    The proposed UX/UI improvements aim to:
+
+    Reduce the steps required to access documentation.
+
+    Simplify navigation between equipment and files.
+
+    Improve the process of submitting comments and information.
+
+    Make QR and NFC interactions more intuitive.
+
+    Establish a consistent visual language across the mobile application and
+    administrative interface.
+
+    Main goal: to make technical information faster to access, easier to
+    understand and more convenient to use in everyday workflows.
+  ua: >-
+    Результатом роботи стала концепція зручної цифрової взаємодії між
+    користувачем, обладнанням та документацією.
+
+
+    Запропоновані UX/UI-рішення спрямовані на:
+
+    Скорочення кількості дій для доступу до документів.
+
+    Спрощення навігації між обладнанням та файлами.
+
+    Покращення процесу передавання коментарів та інформації.
+
+    Підвищення зрозумілості взаємодії з QR та NFC.
+
+    Створення єдиного візуального стилю мобільного застосунку та
+    адміністративної системи.
+
+    Основна мета: зробити доступ до технічної інформації швидшим, зрозумілішим
+    та зручнішим для щоденної роботи.
 gallery:
   - image: >-
       /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/0/image.png
