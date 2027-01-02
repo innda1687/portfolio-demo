@@ -17,13 +17,12 @@ problem:
     and report technical issues directly from their mobile devices
 process:
   en: |-
-    - Analysing user needs and workflows
-    - Designing QR/NFC access and navigation flows
-    - Structuring equipment and document libraries
-    - Creating PDF viewer and comment interfaces
-    - Designing profiles and app settings
-    - Developing a consistent UI design system
-    - Improving the desktop dashboard experience
+    1 · Scan QR / NFC
+    2 · Identify equipment
+    3 · Open documents
+    4 · Read PDF manual
+    5 · Submit comment with photo
+    6 · Receive confirmation
 solution:
   en: >-
     ProSafety is a digital system designed to provide quick access to equipment
