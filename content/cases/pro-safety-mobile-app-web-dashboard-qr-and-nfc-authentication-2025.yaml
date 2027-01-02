@@ -13,14 +13,8 @@ numberText:
   en: Mobile app screens and desktop dashboard elements designed and improved
 problem:
   en: >-
-    When working with machinery and industrial equipment, users need quick and
-    convenient access to technical documentation, manuals and machine-specific
-    information.
-
-
-    The challenge was to create a simple digital solution that connects
-    equipment identification, document access and communication between users
-    and administrators
+    Employees need a simple way to access equipment manuals, scan QR/NFC codes
+    and report technical issues directly from their mobile devices
 process:
   en: |-
     - Analysing user needs and workflows
@@ -34,7 +28,6 @@ solution:
   en: >-
     ProSafety is a digital system designed to provide quick access to equipment
     documentation through QR codes and NFC tags.
-
 
     As part of the UX/UI improvement concept, additional features were proposed,
     including document search, scan confirmation, error handling, photo
