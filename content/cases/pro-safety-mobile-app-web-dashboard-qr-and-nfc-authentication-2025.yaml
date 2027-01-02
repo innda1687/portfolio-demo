@@ -52,10 +52,13 @@ gallery:
     alt: 02 · Onboarding
   - image: >-
       /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/2/image.png
-    alt: "03 · \_Information Architecture"
+    alt: Challenge
   - image: >-
       /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/3/image.png
-    alt: "04 · \_Authentication & Scanning"
+    alt: "03 · \_Information Architecture"
   - image: >-
       /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/4/image.png
+    alt: "04 · \_Authentication & Scanning"
+  - image: >-
+      /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/5/image.png
     alt: 05 · Profile & Settings
