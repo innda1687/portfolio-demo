@@ -8,7 +8,9 @@ cover: >-
 link: https://www.behance.net/dianaluppu
 client: Prosafety ApS
 role: UX/UI Designer
-numberText: {}
+numberValue: 20+
+numberText:
+  en: Mobile app screens and desktop dashboard elements designed and improved
 problem:
   en: >-
     When working with machinery and industrial equipment, users need quick and
