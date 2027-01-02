@@ -20,7 +20,7 @@ problem:
 
     The challenge was to create a simple digital solution that connects
     equipment identification, document access and communication between users
-    and administrators.
+    and administrators
 process:
   en: >-
     Analysing user needs and equipment-related workflows.
@@ -47,27 +47,11 @@ solution:
 
     As part of the UX/UI improvement concept, additional features were proposed,
     including document search, scan confirmation, error handling, photo
-    attachments and comment status tracking.
+    attachments and comment status tracking
 result:
   en: >-
-    The project resulted in a digital interaction concept connecting users,
-    equipment and technical documentation.
-
-    The proposed UX/UI improvements aim to:
-
-    Reduce the steps required to access documentation.
-
-    Simplify navigation between equipment and files.
-
-    Improve the process of submitting comments and information.
-
-    Make QR and NFC interactions more intuitive.
-
-    Establish a consistent visual language across the mobile application and
-    administrative interface.
-
-    Main goal: to make technical information faster to access, easier to
-    understand and more convenient to use in everyday workflows.
+    Main goal is to make technical information faster to access, easier to
+    understand and more convenient to use in everyday workflows
 gallery:
   - image: >-
       /images/cases/pro-safety-mobile-app-web-dashboard-qr-and-nfc-authentication-2025/gallery/0/image.png
