@@ -44,17 +44,6 @@ solution:
     ProSafety is a digital system designed to provide quick access to equipment
     documentation through QR codes and NFC tags.
 
-    The mobile application allows users to:
-
-    Access the system using QR codes or NFC.
-
-    Navigate through equipment and document folders.
-
-    View technical manuals and PDF documents.
-
-    Add comments to documentation.
-
-    Submit information about identified issues.
 
     As part of the UX/UI improvement concept, additional features were proposed,
     including document search, scan confirmation, error handling, photo
