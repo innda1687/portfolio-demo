@@ -22,23 +22,14 @@ problem:
     equipment identification, document access and communication between users
     and administrators
 process:
-  en: >-
-    Analysing user needs and equipment-related workflows.
-
-    Designing user flows for QR code and NFC access.
-
-    Structuring navigation between machines, folders and documents.
-
-    Designing the technical document viewer.
-
-    Creating the comment submission interface.
-
-    Designing the user profile and application settings.
-
-    Developing the visual design system, including colours, typography, buttons
-    and reusable components.
-
-    Reviewing opportunities to improve the desktop dashboard experience.
+  en: |-
+    - Analysing user needs and workflows
+    - Designing QR/NFC access and navigation flows
+    - Structuring equipment and document libraries
+    - Creating PDF viewer and comment interfaces
+    - Designing profiles and app settings
+    - Developing a consistent UI design system
+    - Improving the desktop dashboard experience
 solution:
   en: >-
     ProSafety is a digital system designed to provide quick access to equipment
