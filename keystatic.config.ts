@@ -52,13 +52,18 @@ export default config({
         date: fields.date({ label: "Дата", description: "На головній стоять чотири найновіші. Без дати — за порядком." }),
         cover: fields.image({
           label: "Обкладинка",
-          description: "Для картки на головній і /work; на сторінці кейсу не показується. Горизонтальна, приблизно 1182 × 640 пікселів.",
+          description: "Для карток і для верху сторінки кейсу. Горизонтальна, приблизно 1182 × 640 пікселів.",
           directory: "public/images/cases",
           publicPath: "/images/cases/",
           validation: { isRequired: true },
         }),
         link: fields.url({ label: "Посилання на Behance", description: "Порожнє поле веде на профіль." }),
         /* Розділи сторінки /work/slug. Поки всі порожні й галереї немає, картка веде на Behance. */
+        /* Картки праворуч від обкладинки на сторінці кейсу. Порожні поля не показуються; рік береться з «Дати». */
+        client: fields.text({ label: "Клієнт" }),
+        role: fields.text({ label: "Роль", description: "Наприклад: UX/UI Designer." }),
+        numberValue: fields.text({ label: "У цифрах: число", description: "Наприклад: 20. Порожнє поле ховає картку." }),
+        numberText: translated("У цифрах: підпис"),
         problem: translated("Проблема"),
         process: translated("Процес"),
         solution: translated("Рішення"),
