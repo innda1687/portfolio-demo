@@ -17,16 +17,12 @@ problem:
     convenient access to technical documentation, manuals and machine-specific
     information.
 
+
     The challenge was to create a simple digital solution that connects
     equipment identification, document access and communication between users
     and administrators.
 process:
   en: >-
-    The project involved analysing user scenarios, structuring the mobile
-    application and designing the user interface.
-
-    Key stages included:
-
     Analysing user needs and equipment-related workflows.
 
     Designing user flows for QR code and NFC access.
